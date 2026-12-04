@@ -1,0 +1,1488 @@
+[
+  {
+    "id": "aicte-pragati",
+    "title": "AICTE Pragati Scholarship for Girls (Degree)",
+    "category": "Women in STEM",
+    "schemeType": "Government",
+    "administeringBody": "All India Council for Technical Education (AICTE), Ministry of Education",
+    "awardAmount": 50000,
+    "awardFormatted": "₹50,000 / year",
+    "awardDetails": "₹50,000 per annum contingency allowance towards college tuition, books, equipment, and hostel fees throughout the 4-year degree course.",
+    "deadlineDaysFromNow": 12,
+    "portalUrl": "https://www.aicte-pragati-saksham-gov.in",
+    "portalName": "National Scholarship Portal (NSP)",
+    "isGovernment": true,
+    "policyConflictGroup": "CENTRAL_GOVT_SCHEME",
+    "dualAvailingPolicy": "Cannot be held simultaneously with other Central Government scholarships; students receiving state post-matric tuition fee reimbursement may avail contingency allowance with university NOC.",
+    "eligibility": {
+      "genders": ["Female"],
+      "castes": ["General", "OBC", "SC", "ST", "EWS"],
+      "states": ["ALL"],
+      "degrees": ["B.Tech", "B.E."],
+      "maxIncome": 800000,
+      "minGpa": 6.0,
+      "minPercentage": 60,
+      "specialConditions": "Female student admitted to 1st year of AICTE-approved technical degree program. Maximum two girl children per family."
+    },
+    "requiredDocuments": [
+      "income_cert",
+      "caste_cert",
+      "bonafide_cert",
+      "marksheet_12th",
+      "domicile_cert"
+    ],
+    "renewalConditions": "Must pass all semester examinations without pending backlogs, maintain at least 75% attendance, and submit renewal endorsement from College Principal.",
+    "disbursementMode": "Direct Benefit Transfer (DBT) via Public Financial Management System (PFMS) into student's Aadhaar-seeded bank account.",
+    "translations": {
+      "hi": {
+        "title": "एआईसीटीई प्रगति बालिका छात्रवृत्ति योजना",
+        "summary": "तकनीकी शिक्षा (बी.टेक/बी.ई.) प्राप्त कर रही बालिकाओं के लिए केंद्र सरकार की योजना। प्रति वर्ष ₹50,000 की सहायता।"
+      },
+      "te": {
+        "title": "AICTE ప్రగతి బాలికల స్కాలర్‌షిప్",
+        "summary": "సాంకేతిక ఇంజనీరింగ్ (B.Tech) కోర్సుల్లో చేరిన ప్రతిభావంతులైన బాలికలకు ఏటా ₹50,000 కేంద్ర ప్రభుత్వ స్కాలర్‌షిప్."
+      }
+    }
+  },
+  {
+    "id": "telangana-epass-bc",
+    "title": "Telangana State ePASS Post-Matric Scholarship (BC/EBC)",
+    "category": "Government",
+    "schemeType": "State Government",
+    "administeringBody": "Backward Classes Welfare Department, Government of Telangana",
+    "awardAmount": 35000,
+    "awardFormatted": "₹35,000 - Full Tuition Fee Reimbursement",
+    "awardDetails": "Full Reimbursement of Tuition Fee (RTF) sanctioned directly to institution plus Maintenance Charges (MTF) credited to student account.",
+    "deadlineDaysFromNow": 18,
+    "portalUrl": "https://telanganaepass.cgg.gov.in",
+    "portalName": "Telangana ePASS Portal",
+    "isGovernment": true,
+    "policyConflictGroup": "STATE_EPASS_SCHEME",
+    "dualAvailingPolicy": "Students availing full state fee reimbursement cannot claim central scheme tuition waivers for the same academic year.",
+    "eligibility": {
+      "genders": ["Female", "Male", "Other"],
+      "castes": ["OBC", "EWS"],
+      "states": ["Telangana"],
+      "degrees": ["B.Tech", "B.E.", "MBBS", "B.Sc", "B.Com", "B.A.", "M.Tech", "MBA", "Diploma"],
+      "maxIncome": 200000,
+      "minGpa": 5.0,
+      "minPercentage": 50,
+      "specialConditions": "Telangana domicile. 75% aggregate attendance mandatory in college biometric attendance system."
+    },
+    "requiredDocuments": [
+      "income_cert",
+      "caste_cert",
+      "domicile_cert",
+      "bonafide_cert",
+      "bank_passbook",
+      "marksheet_prev_year"
+    ],
+    "renewalConditions": "Continuous promotion to next year without disciplinary action, 75% biometric attendance, renewal application stamped by college nodal officer.",
+    "disbursementMode": "State Treasury e-Payment system directly to college tuition fee account and student MTF savings account.",
+    "translations": {
+      "hi": {
+        "title": "तेलंगाना ई-पास पोस्ट-मैट्रिक छात्रवृत्ति (बीसी/ईबीसी)",
+        "summary": "तेलंगाना के पिछड़ा वर्ग के छात्रों के लिए पूर्ण शिक्षण शुल्क प्रतिपूर्ति और मासिक रखरखाव भत्ता।"
+      },
+      "te": {
+        "title": "తెలంగాణ ePASS పోస్ట్-మెట్రిక్ స్కాలర్‌షిప్ (BC/EBC)",
+        "summary": "తెలంగాణ బీసీ మరియు ఈబీసీ విద్యార్థుల కోసం పూర్తి కాలేజీ ఫీజు రీయింబర్స్‌మెంట్ మరియు మెయింటెనెన్స్ ఛార్జీలు."
+      }
+    }
+  },
+  {
+    "id": "reliance-foundation-ug",
+    "title": "Reliance Foundation Undergraduate Scholarship",
+    "category": "Need-Based",
+    "schemeType": "Private Foundation",
+    "administeringBody": "Reliance Foundation, Corporate Social Responsibility Initiative",
+    "awardAmount": 200000,
+    "awardFormatted": "Up to ₹2,00,000",
+    "awardDetails": "Up to ₹2,00,000 grant disbursed over the degree duration, with priority given to girl students and students with household income under ₹2.5 Lakhs.",
+    "deadlineDaysFromNow": 24,
+    "portalUrl": "https://www.scholarships.reliancefoundation.org",
+    "portalName": "Reliance Foundation Application System",
+    "isGovernment": false,
+    "policyConflictGroup": "PRIVATE_FOUNDATION_1",
+    "dualAvailingPolicy": "Non-conflicting private grant: Can be availed alongside government state tuition reimbursements as supplemental maintenance aid.",
+    "eligibility": {
+      "genders": ["Female", "Male", "Other"],
+      "castes": ["General", "OBC", "SC", "ST", "EWS"],
+      "states": ["ALL"],
+      "degrees": ["B.Tech", "B.E.", "B.Sc", "B.Com", "B.A.", "MBBS"],
+      "maxIncome": 250000,
+      "minGpa": 7.5,
+      "minPercentage": 75,
+      "specialConditions": "Must be enrolled full-time in first year of recognized undergraduate degree. Requires passing online aptitude test."
+    },
+    "requiredDocuments": [
+      "income_cert",
+      "marksheet_12th",
+      "bonafide_cert",
+      "aadhaar_card",
+      "bank_passbook"
+    ],
+    "renewalConditions": "Annual submission of academic transcripts showing minimum 7.0 CGPA, positive character conduct from department head.",
+    "disbursementMode": "Electronic NEFT/RTGS transfer directly into student savings bank account in two annual installments.",
+    "translations": {
+      "hi": {
+        "title": "रिलायंस फाउंडेशन स्नातक छात्रवृत्ति",
+        "summary": "कम आय वाले परिवारों के मेधावी छात्रों के लिए ₹2,00,000 तक की निजी फाउंडेशन वित्तीय सहायता।"
+      },
+      "te": {
+        "title": "రిలయన్స్ ఫౌండేషన్ అండర్ గ్రాడ్యుయేట్ స్కాలర్‌షిప్",
+        "summary": "ఆర్థికంగా వెనుకబడిన ప్రతిభావంతులైన డిగ్రీ విద్యార్థులకు గరిష్టంగా ₹2,00,000 వరకు రిలయన్స్ గ్రాంట్."
+      }
+    }
+  },
+  {
+    "id": "kotak-kanya",
+    "title": "Kotak Kanya Scholarship for Meritorious Girls",
+    "category": "Women in STEM",
+    "schemeType": "Private Foundation",
+    "administeringBody": "Kotak Education Foundation & Buddy4Study",
+    "awardAmount": 150000,
+    "awardFormatted": "₹1,50,000 / year",
+    "awardDetails": "Financial assistance of ₹1.5 Lakh per year to cover tuition fees, laptop, stationery, and hostel expenses until graduation.",
+    "deadlineDaysFromNow": 7,
+    "portalUrl": "https://kotak.buddy4study.com",
+    "portalName": "Kotak Education Foundation Portal",
+    "isGovernment": false,
+    "policyConflictGroup": "PRIVATE_FOUNDATION_2",
+    "dualAvailingPolicy": "Can be combined with state scholarships, provided total combined aid does not exceed verified annual educational expenditure.",
+    "eligibility": {
+      "genders": ["Female"],
+      "castes": ["General", "OBC", "SC", "ST", "EWS"],
+      "states": ["ALL"],
+      "degrees": ["B.Tech", "B.E.", "MBBS", "B.Arch", "B.Sc"],
+      "maxIncome": 600000,
+      "minGpa": 8.0,
+      "minPercentage": 85,
+      "specialConditions": "Exclusively for meritorious girl students admitted to professional degree courses in NAAC/NIRF accredited institutes."
+    },
+    "requiredDocuments": [
+      "income_cert",
+      "marksheet_12th",
+      "bonafide_cert",
+      "fee_receipt",
+      "aadhaar_card"
+    ],
+    "renewalConditions": "Annual academic audit requiring at least 7.5 CGPA, zero backlogs, and attendance at mentoring webinars.",
+    "disbursementMode": "Bank transfer directly to verified institution tuition fee account or student bank account.",
+    "translations": {
+      "hi": {
+        "title": "कोटक कन्या मेधावी छात्रा छात्रवृत्ति",
+        "summary": "इंजीनियरिंग और मेडिकल में प्रवेश लेने वाली छात्राओं को प्रति वर्ष ₹1,50,000 की वित्तीय सहायता।"
+      },
+      "te": {
+        "title": "కోటక్ కన్యా స్కాలర్‌షిప్",
+        "summary": "వృత్తి విద్యా కోర్సుల్లో చదువుతున్న మెరిట్ బాలికలకు ఏటా ₹1,50,000 కోటక్ ఎడ్యుకేషన్ ఫౌండేషన్ స్కాలర్‌షిప్."
+      }
+    }
+  },
+  {
+    "id": "nsp-central-sector",
+    "title": "Central Sector Scheme of Scholarships for College and University Students (CSSS)",
+    "category": "Merit-Based",
+    "schemeType": "Government",
+    "administeringBody": "Department of Higher Education, Ministry of Education, Govt. of India",
+    "awardAmount": 20000,
+    "awardFormatted": "₹12,000 - ₹20,000 / year",
+    "awardDetails": "₹12,000 per annum for undergraduate studies (first 3 years) and ₹20,000 per annum at postgraduate level for daily maintenance allowance.",
+    "deadlineDaysFromNow": 15,
+    "portalUrl": "https://scholarships.gov.in",
+    "portalName": "National Scholarship Portal (NSP)",
+    "isGovernment": true,
+    "policyConflictGroup": "CENTRAL_GOVT_SCHEME",
+    "dualAvailingPolicy": "Strictly prohibits receiving any other state or central government scholarship simultaneously.",
+    "eligibility": {
+      "genders": ["Female", "Male", "Other"],
+      "castes": ["General", "OBC", "SC", "ST", "EWS"],
+      "states": ["ALL"],
+      "degrees": ["B.Tech", "B.E.", "MBBS", "B.Sc", "B.Com", "B.A."],
+      "maxIncome": 450000,
+      "minGpa": 8.0,
+      "minPercentage": 80,
+      "specialConditions": "Must be within top 20th percentile in respective State Higher Secondary Board examination."
+    },
+    "requiredDocuments": [
+      "income_cert",
+      "marksheet_12th",
+      "bonafide_cert",
+      "aadhaar_card",
+      "bank_passbook"
+    ],
+    "renewalConditions": "Maintain minimum 50% marks in university exams and 75% attendance; continuous unbroken study.",
+    "disbursementMode": "DBT via PFMS directly to student savings account.",
+    "translations": {
+      "hi": {
+        "title": "कॉलेज और विश्वविद्यालय छात्रों के लिए केंद्रीय क्षेत्र छात्रवृत्ति योजना",
+        "summary": "बोर्ड परीक्षा के शीर्ष 20 प्रतिशत मेधावी छात्रों के लिए ₹12,000 से ₹20,000 प्रति वर्ष।"
+      },
+      "te": {
+        "title": "సెంట్రల్ సెక్టార్ కాలేజీ స్కాలర్‌షిప్ పథకం",
+        "summary": "బోర్డు పరీక్షల్లో టాప్ 20% మెరిట్ సాధించిన విద్యార్థులకు వార్షిక ₹12,000 - ₹20,000 కేంద్ర ప్రభుత్వ స్కాలర్‌షిప్."
+      }
+    }
+  },
+  {
+    "id": "post-matric-sc",
+    "title": "Post Matric Scholarship for Scheduled Caste (SC) Students",
+    "category": "Government",
+    "schemeType": "Government",
+    "administeringBody": "Ministry of Social Justice and Empowerment, Govt. of India",
+    "awardAmount": 65000,
+    "awardFormatted": "Full Non-Refundable Fee + ₹13,500 Maintenance",
+    "awardDetails": "100% reimbursement of compulsory non-refundable college fees plus monthly maintenance allowance for hostellers/day-scholars.",
+    "deadlineDaysFromNow": 9,
+    "portalUrl": "https://scholarships.gov.in",
+    "portalName": "NSP / State Welfare Portals",
+    "isGovernment": true,
+    "policyConflictGroup": "CENTRAL_POST_MATRIC",
+    "dualAvailingPolicy": "Cannot be combined with another government post-matric scholarship.",
+    "eligibility": {
+      "genders": ["Female", "Male", "Other"],
+      "castes": ["SC"],
+      "states": ["ALL"],
+      "degrees": ["B.Tech", "B.E.", "MBBS", "B.Sc", "B.Com", "B.A.", "M.Tech", "MBA", "Diploma"],
+      "maxIncome": 250000,
+      "minGpa": 4.5,
+      "minPercentage": 45,
+      "specialConditions": "Student must belong to Scheduled Caste community recognized in their domicile state."
+    },
+    "requiredDocuments": [
+      "caste_cert",
+      "income_cert",
+      "bonafide_cert",
+      "domicile_cert",
+      "fee_receipt",
+      "bank_passbook"
+    ],
+    "renewalConditions": "Annual promotion to subsequent year of study without year-drop.",
+    "disbursementMode": "DBT via 60:40 Centre-State sharing into Aadhaar linked account.",
+    "translations": {
+      "hi": {
+        "title": "अनुसूचित जाति (एससी) छात्रों के लिए पोस्ट-मैट्रिक छात्रवृत्ति",
+        "summary": "एससी वर्ग के विद्यार्थियों के लिए संपूर्ण शैक्षणिक शुल्क और मासिक निर्वाह भत्ता।"
+      },
+      "te": {
+        "title": "SC విద్యార్థులకు పోస్ట్ మెట్రిక్ స్కాలర్‌షిప్",
+        "summary": "ఎస్సీ వర్గాల విద్యార్థులకు పూర్తి కాలేజ్ ఫీజుల రీయింబర్స్‌మెంట్ మరియు హాస్టల్ అలవెన్స్."
+      }
+    }
+  },
+  {
+    "id": "post-matric-st",
+    "title": "Post Matric Scholarship Scheme for Scheduled Tribe (ST) Students",
+    "category": "Government",
+    "schemeType": "Government",
+    "administeringBody": "Ministry of Tribal Affairs, Govt. of India",
+    "awardAmount": 60000,
+    "awardFormatted": "Full Tuition Fee + ₹12,000 Maintenance",
+    "awardDetails": "Comprehensive tuition fee reimbursement plus book bank, study tour allowance, and monthly maintenance stipend.",
+    "deadlineDaysFromNow": 11,
+    "portalUrl": "https://scholarships.gov.in",
+    "portalName": "National Scholarship Portal",
+    "isGovernment": true,
+    "policyConflictGroup": "CENTRAL_POST_MATRIC",
+    "dualAvailingPolicy": "Cannot be combined with other Central/State government tuition aids.",
+    "eligibility": {
+      "genders": ["Female", "Male", "Other"],
+      "castes": ["ST"],
+      "states": ["ALL"],
+      "degrees": ["B.Tech", "B.E.", "MBBS", "B.Sc", "B.Com", "B.A.", "Diploma"],
+      "maxIncome": 250000,
+      "minGpa": 4.5,
+      "minPercentage": 45,
+      "specialConditions": "Must hold valid ST community certificate issued by Revenue Competent Authority."
+    },
+    "requiredDocuments": [
+      "caste_cert",
+      "income_cert",
+      "bonafide_cert",
+      "domicile_cert",
+      "bank_passbook"
+    ],
+    "renewalConditions": "Annual promotion without disciplinary suspension.",
+    "disbursementMode": "Direct Benefit Transfer through PFMS.",
+    "translations": {
+      "hi": {
+        "title": "अनुसूचित जनजाति (एसटी) छात्रों के लिए पोस्ट-मैट्रिक छात्रवृत्ति",
+        "summary": "जनजातीय वर्ग के छात्रों के लिए केंद्र सरकार की पूर्ण शुल्क सहायता योजना।"
+      },
+      "te": {
+        "title": "ST విద్యార్థులకు పోస్ట్ మెట్రిక్ స్కాలర్‌షిప్",
+        "summary": "గిరిజన తెగల విద్యార్థులకు వంద శాతం ట్యూషన్ ఫీజు మరియు వార్షిక స్టైపెండ్."
+      }
+    }
+  },
+  {
+    "id": "hdfc-parivartan-ecss",
+    "title": "HDFC Bank Parivartan's ECSS Programme",
+    "category": "Need-Based",
+    "schemeType": "Private CSR",
+    "administeringBody": "HDFC Bank CSR & Buddy4Study",
+    "awardAmount": 75000,
+    "awardFormatted": "₹75,000 / year",
+    "awardDetails": "Direct grant of ₹75,000 to assist undergraduate students facing financial crises or bereavement of primary earning member.",
+    "deadlineDaysFromNow": 5,
+    "portalUrl": "https://www.buddy4study.com/page/hdfc-bank-parivartans-ecss-programme",
+    "portalName": "HDFC Parivartan Portal",
+    "isGovernment": false,
+    "policyConflictGroup": "PRIVATE_FOUNDATION_3",
+    "dualAvailingPolicy": "Permissible with government scholarships; acts as supplemental disaster/distress educational support.",
+    "eligibility": {
+      "genders": ["Female", "Male", "Other"],
+      "castes": ["General", "OBC", "SC", "ST", "EWS"],
+      "states": ["ALL"],
+      "degrees": ["B.Tech", "B.E.", "MBBS", "B.Sc", "B.Com", "B.A."],
+      "maxIncome": 250000,
+      "minGpa": 6.5,
+      "minPercentage": 65,
+      "specialConditions": "Preference given to students who faced sudden economic shock or loss of breadwinner in past 2 years."
+    },
+    "requiredDocuments": [
+      "income_cert",
+      "marksheet_prev_year",
+      "bonafide_cert",
+      "fee_receipt",
+      "bank_passbook"
+    ],
+    "renewalConditions": "Annual re-application with academic progress report and financial situation update.",
+    "disbursementMode": "Electronic Wire directly to verified student bank account.",
+    "translations": {
+      "hi": {
+        "title": "एचडीएफसी बैंक परिवर्तन ईसीएसएस कार्यक्रम",
+        "summary": "आर्थिक संकट या पारिवारिक विपदा झेल रहे कॉलेज छात्रों के लिए ₹75,000 की वार्षिक सहायता।"
+      },
+      "te": {
+        "title": "HDFC బ్యాంక్ పరివర్తన్ ECSS ప్రోగ్రామ్",
+        "summary": "ఆర్థిక సంక్షోభం ఎదుర్కొంటున్న విద్యార్థులకు ₹75,000 సహాయం అందించే ప్రైవేట్ CSR స్కాలర్‌షిప్."
+      }
+    }
+  },
+  {
+    "id": "aicte-saksham",
+    "title": "AICTE Saksham Scholarship Scheme for Specially-Abled Students",
+    "category": "Government",
+    "schemeType": "Government",
+    "administeringBody": "All India Council for Technical Education (AICTE)",
+    "awardAmount": 50000,
+    "awardFormatted": "₹50,000 / year",
+    "awardDetails": "₹50,000 per annum towards college fee, specialized assistive equipment, software, and living allowances.",
+    "deadlineDaysFromNow": 14,
+    "portalUrl": "https://www.aicte-pragati-saksham-gov.in",
+    "portalName": "NSP AICTE Portal",
+    "isGovernment": true,
+    "policyConflictGroup": "CENTRAL_GOVT_SCHEME",
+    "dualAvailingPolicy": "Cannot be combined with other Central Government fellowship/scholarship schemes.",
+    "eligibility": {
+      "genders": ["Female", "Male", "Other"],
+      "castes": ["General", "OBC", "SC", "ST", "EWS"],
+      "states": ["ALL"],
+      "degrees": ["B.Tech", "B.E.", "Diploma"],
+      "maxIncome": 800000,
+      "minGpa": 5.5,
+      "minPercentage": 55,
+      "specialConditions": "Must have disability certificate indicating not less than 40% disability (PwD)."
+    },
+    "requiredDocuments": [
+      "income_cert",
+      "disability_cert",
+      "bonafide_cert",
+      "marksheet_12th",
+      "bank_passbook"
+    ],
+    "renewalConditions": "Promoted to next class with passing marks in all subjects.",
+    "disbursementMode": "DBT via PFMS directly to student bank account.",
+    "translations": {
+      "hi": {
+        "title": "एआईसीटीई सक्षम छात्रवृत्ति (दिव्यांग छात्र)",
+        "summary": "दिव्यांग (40%+ PwD) तकनीकी छात्रों के लिए ₹50,000 प्रति वर्ष की प्रोत्साहन राशि।"
+      },
+      "te": {
+        "title": "AICTE సక్షమ్ స్కాలర్‌షిప్ (దివ్యాంగులకు)",
+        "summary": "40% కంటే ఎక్కువ అంగవైకల్యం ఉన్న ఇంజనీరింగ్ విద్యార్థులకు ₹50,000 వార్షిక స్కాలర్‌షిప్."
+      }
+    }
+  },
+  {
+    "id": "tata-trusts-ug",
+    "title": "Tata Trusts Medical and Professional Undergraduate Scholarship",
+    "category": "Merit-Based",
+    "schemeType": "Private Foundation",
+    "administeringBody": "Tata Trusts Educational Grants Program",
+    "awardAmount": 50000,
+    "awardFormatted": "Up to ₹50,000 / year",
+    "awardDetails": "Reimbursement of 30% to 80% of annual tuition fees for students in engineering, medical, and applied sciences.",
+    "deadlineDaysFromNow": 28,
+    "portalUrl": "https://www.tatatrusts.org/our-work/individual-grants-programme/education-grants",
+    "portalName": "Tata Trusts Portal",
+    "isGovernment": false,
+    "policyConflictGroup": "PRIVATE_TATA",
+    "dualAvailingPolicy": "Compatible with state fee reimbursements; bridge funding for non-covered expenses.",
+    "eligibility": {
+      "genders": ["Female", "Male", "Other"],
+      "castes": ["General", "OBC", "SC", "ST", "EWS"],
+      "states": ["ALL"],
+      "degrees": ["B.Tech", "B.E.", "MBBS", "B.Arch"],
+      "maxIncome": 450000,
+      "minGpa": 7.0,
+      "minPercentage": 70,
+      "specialConditions": "Enrolled in recognized government or government-aided college."
+    },
+    "requiredDocuments": [
+      "income_cert",
+      "fee_receipt",
+      "marksheet_prev_year",
+      "bonafide_cert",
+      "bank_passbook"
+    ],
+    "renewalConditions": "Reapply every year with minimum 6.5 CGPA in current semester exams.",
+    "disbursementMode": "Cheque or direct RTGS to institution or student account.",
+    "translations": {
+      "hi": {
+        "title": "टाटा ट्रस्ट्स स्नातक वृत्ति योजना",
+        "summary": "इंजीनियरिंग एवं मेडिकल छात्रों को शिक्षण शुल्क का 30-80% प्रतिपूर्ति करने वाला प्रतिष्ठित अनुदान।"
+      },
+      "te": {
+        "title": "టాటా ట్రస్ట్స్ అండర్ గ్రాడ్యుయేట్ స్కాలర్‌షిప్",
+        "summary": "మెరిట్ కలిగిన ఇంజనీరింగ్ మరియు మెడికల్ విద్యార్థులకు టాటా ట్రస్ట్స్ అందించే ₹50,000 గ్రాంట్."
+      }
+    }
+  },
+  {
+    "id": "ap-jagananna-vidya",
+    "title": "Andhra Pradesh Jagananna Vidya Deevena (RTF)",
+    "category": "Government",
+    "schemeType": "State Government",
+    "administeringBody": "Higher Education & Social Welfare Dept, Government of Andhra Pradesh",
+    "awardAmount": 45000,
+    "awardFormatted": "100% Complete Tuition Fee Reimbursement",
+    "awardDetails": "Full tuition fee reimbursement credited in quarterly installments into mother's bank account.",
+    "deadlineDaysFromNow": 16,
+    "portalUrl": "https://jnanabhumi.ap.gov.in",
+    "portalName": "Jnanabhumi AP Portal",
+    "isGovernment": true,
+    "policyConflictGroup": "STATE_EPASS_SCHEME",
+    "dualAvailingPolicy": "Students availing full AP RTF cannot claim duplicate Central Sector fee subsidies.",
+    "eligibility": {
+      "genders": ["Female", "Male", "Other"],
+      "castes": ["General", "OBC", "SC", "ST", "EWS"],
+      "states": ["Andhra Pradesh"],
+      "degrees": ["B.Tech", "B.E.", "MBBS", "B.Sc", "B.Com", "B.A.", "M.Tech", "MBA", "Diploma"],
+      "maxIncome": 250000,
+      "minGpa": 5.0,
+      "minPercentage": 50,
+      "specialConditions": "Andhra Pradesh resident. Requires minimum 75% college attendance. Family landholding must be under 10 acres wetland / 25 acres dryland."
+    },
+    "requiredDocuments": [
+      "income_cert",
+      "caste_cert",
+      "domicile_cert",
+      "bonafide_cert",
+      "bank_passbook"
+    ],
+    "renewalConditions": "Quarterly biometric attendance verification and clearance of semester exams.",
+    "disbursementMode": "Quarterly direct deposit to verified mother's Aadhaar linked bank account.",
+    "translations": {
+      "hi": {
+        "title": "आंध्र प्रदेश जगनन्ना विद्या दीवेना योजना",
+        "summary": "आंध्र प्रदेश के सभी पात्र गरीब विद्यार्थियों के लिए शत-प्रतिशत कॉलेज ट्यूशन फीस वापसी।"
+      },
+      "te": {
+        "title": "ఆంధ్రప్రదేశ్ జగనన్న విద్యా దీవెన",
+        "summary": "ఏపీ విద్యార్థుల కోసం పూర్తి కాలేజ్ ట్యూషన్ ఫీజు రీయింబర్స్‌మెంట్ నేరుగా తల్లుల ఖాతాల్లో జమ."
+      }
+    }
+  },
+  {
+    "id": "karnataka-epass-vidyasiri",
+    "title": "Karnataka Vidyasiri Scholarship (Food & Accommodation Scheme)",
+    "category": "Government",
+    "schemeType": "State Government",
+    "administeringBody": "Department of Backward Classes Welfare, Government of Karnataka",
+    "awardAmount": 15000,
+    "awardFormatted": "₹15,000 / year (₹1,500/month)",
+    "awardDetails": "Monthly stipend of ₹1,500 for 10 months to cover hostel and private boarding expenses for students without hostel seats.",
+    "deadlineDaysFromNow": 20,
+    "portalUrl": "https://ssp.postmatric.karnataka.gov.in",
+    "portalName": "State Scholarship Portal (SSP) Karnataka",
+    "isGovernment": true,
+    "policyConflictGroup": "STATE_EPASS_SCHEME",
+    "dualAvailingPolicy": "Cannot be availed if student is residing in government-run departmental hostels.",
+    "eligibility": {
+      "genders": ["Female", "Male", "Other"],
+      "castes": ["OBC", "SC", "ST"],
+      "states": ["Karnataka"],
+      "degrees": ["B.Tech", "B.E.", "B.Sc", "B.Com", "B.A.", "Diploma"],
+      "maxIncome": 250000,
+      "minGpa": 5.0,
+      "minPercentage": 50,
+      "specialConditions": "Karnataka domicile. College must be located more than 5 km away from student's native village/town."
+    },
+    "requiredDocuments": [
+      "income_cert",
+      "caste_cert",
+      "domicile_cert",
+      "bonafide_cert",
+      "bank_passbook"
+    ],
+    "renewalConditions": "Annual submission of rental agreement/hostel proof and passing semester marks.",
+    "disbursementMode": "Direct DBT through Karnataka SSP portal via Aadhaar payment bridge.",
+    "translations": {
+      "hi": {
+        "title": "कर्नाटक विद्यासिरी छात्रवृत्ति योजना",
+        "summary": "कर्नाटक के गैर-छात्रावासी छात्रों के लिए भोजन और आवास हेतु ₹15,000 वार्षिक भत्ता।"
+      },
+      "te": {
+        "title": "కర్ణాటక విద్యాసిరి స్కాలర్‌షిప్ పథకం",
+        "summary": "హాస్టల్ సీటు దక్కని వెనుకబడిన తరగతుల కర్ణాటక విద్యార్థులకు నెలకు ₹1,500 భోజన వసతి భత్యం."
+      }
+    }
+  },
+  {
+    "id": "mahadbt-ebc",
+    "title": "Maharashtra Rajarshi Chhatrapati Shahu Maharaj Shikshan Shulkh Shishyavrutti (EBC)",
+    "category": "Government",
+    "schemeType": "State Government",
+    "administeringBody": "Directorate of Technical Education, Maharashtra (MahaDBT)",
+    "awardAmount": 40000,
+    "awardFormatted": "50% Tuition & Exam Fee Waiver",
+    "awardDetails": "50% reimbursement of tuition fees and exam fees in government and private unaided technical/professional colleges.",
+    "deadlineDaysFromNow": 22,
+    "portalUrl": "https://mahadbt.maharashtra.gov.in",
+    "portalName": "MahaDBT Portal",
+    "isGovernment": true,
+    "policyConflictGroup": "STATE_EPASS_SCHEME",
+    "dualAvailingPolicy": "Not applicable to students admitted through institutional quota / management seats.",
+    "eligibility": {
+      "genders": ["Female", "Male", "Other"],
+      "castes": ["General", "EWS"],
+      "states": ["Maharashtra"],
+      "degrees": ["B.Tech", "B.E.", "MBBS", "B.Sc", "B.Com", "B.A.", "Diploma"],
+      "maxIncome": 800000,
+      "minGpa": 5.0,
+      "minPercentage": 50,
+      "specialConditions": "Maharashtra domicile. Must have taken admission through Centralized Admission Process (CAP)."
+    },
+    "requiredDocuments": [
+      "income_cert",
+      "domicile_cert",
+      "cap_allotment_letter",
+      "bonafide_cert",
+      "bank_passbook"
+    ],
+    "renewalConditions": "Maintain minimum 50% passing aggregate and clear exams per university guidelines.",
+    "disbursementMode": "Two instalments transferred via MahaDBT DBT portal.",
+    "translations": {
+      "hi": {
+        "title": "महाराष्ट्र राजर्षि शाहू महाराज ईबीसी छात्रवृत्ति",
+        "summary": "महाराष्ट्र के ईडब्ल्यूएस और सामान्य वर्ग के छात्रों के लिए 50% शिक्षण शुल्क छूट।"
+      },
+      "te": {
+        "title": "మహారాష్ట్ర రాజర్షి ఛత్రపతి సాహు ఈబీసీ స్కాలర్‌షిప్",
+        "summary": "మహారాష్ట్రలో ప్రొఫెషనల్ కోర్సులు చదివే ఆర్థికంగా బలహీన వర్గాల విద్యార్థులకు 50% ఫీజు మాఫీ."
+      }
+    }
+  },
+  {
+    "id": "vidyasaarathi-acc",
+    "title": "ACC Vidyasaarathi Scholarship for Technical Degree",
+    "category": "Need-Based",
+    "schemeType": "Corporate CSR",
+    "administeringBody": "ACC Cements & NSDL Vidyasaarathi",
+    "awardAmount": 30000,
+    "awardFormatted": "₹30,000 / year",
+    "awardDetails": "Financial scholarship to cover academic tuition and lab consumables for engineering and science students.",
+    "deadlineDaysFromNow": 13,
+    "portalUrl": "https://www.vidyasaarathi.co.in",
+    "portalName": "Vidyasaarathi NSDL Portal",
+    "isGovernment": false,
+    "policyConflictGroup": "PRIVATE_VIDYASAARATHI",
+    "dualAvailingPolicy": "Can be combined with any government scholarship.",
+    "eligibility": {
+      "genders": ["Female", "Male", "Other"],
+      "castes": ["General", "OBC", "SC", "ST", "EWS"],
+      "states": ["ALL"],
+      "degrees": ["B.Tech", "B.E.", "Diploma"],
+      "maxIncome": 500000,
+      "minGpa": 6.0,
+      "minPercentage": 60,
+      "specialConditions": "Preference given to students living in vicinity of ACC manufacturing operational plants."
+    },
+    "requiredDocuments": [
+      "income_cert",
+      "fee_receipt",
+      "bonafide_cert",
+      "marksheet_prev_year",
+      "bank_passbook"
+    ],
+    "renewalConditions": "Passing certificate for all academic modules with minimum 6.0 SGPA.",
+    "disbursementMode": "NSDL direct bank disbursement.",
+    "translations": {
+      "hi": {
+        "title": "एसीसी विद्यासारथी तकनीकी छात्रवृत्ति",
+        "summary": "इंजीनियरिंग एवं डिप्लोमा छात्रों के लिए ₹30,000 वार्षिक विद्यासारथी सहायता।"
+      },
+      "te": {
+        "title": "ACC విద్యాసారథి టెక్నికల్ స్కాలర్‌షిప్",
+        "summary": "ఇంజనీరింగ్ మరియు డిప్లొమా విద్యార్థుల కోసం NSDL విద్యాసారథి ₹30,000 స్కాలర్‌షిప్."
+      }
+    }
+  },
+  {
+    "id": "vidyasaarathi-jsw-udaan",
+    "title": "JSW Udaan Scholarship for Undergraduate Engineering",
+    "category": "Merit-Based",
+    "schemeType": "Corporate CSR",
+    "administeringBody": "JSW Foundation & Vidyasaarathi",
+    "awardAmount": 40000,
+    "awardFormatted": "₹40,000 / year",
+    "awardDetails": "₹40,000 grant intended for students pursuing undergraduate professional studies in civil, mechanical, electrical, and computer science engineering.",
+    "deadlineDaysFromNow": 19,
+    "portalUrl": "https://www.vidyasaarathi.co.in",
+    "portalName": "NSDL Vidyasaarathi",
+    "isGovernment": false,
+    "policyConflictGroup": "PRIVATE_VIDYASAARATHI",
+    "dualAvailingPolicy": "No restriction on combining with state scholarships.",
+    "eligibility": {
+      "genders": ["Female", "Male", "Other"],
+      "castes": ["General", "OBC", "SC", "ST", "EWS"],
+      "states": ["ALL"],
+      "degrees": ["B.Tech", "B.E."],
+      "maxIncome": 500000,
+      "minGpa": 6.5,
+      "minPercentage": 65,
+      "specialConditions": "Must be enrolled in 1st, 2nd, or 3rd year of B.Tech program."
+    },
+    "requiredDocuments": [
+      "income_cert",
+      "marksheet_prev_year",
+      "bonafide_cert",
+      "fee_receipt",
+      "bank_passbook"
+    ],
+    "renewalConditions": "Submission of verified marksheets showing no un-cleared backlogs.",
+    "disbursementMode": "Direct credit to student's verified bank account.",
+    "translations": {
+      "hi": {
+        "title": "जेएसडब्ल्यू उड़ान इंजीनियरिंग छात्रवृत्ति",
+        "summary": "इंजीनियरिंग डिग्री छात्रों के लिए जेएसडब्ल्यू फाउंडेशन की ₹40,000 की वार्षिक सहायता।"
+      },
+      "te": {
+        "title": "JSW ఉడాన్ ఇంజనీరింగ్ స్కాలర్‌షిప్",
+        "summary": "బి.టెక్ విద్యార్థులకు ట్యూషన్ మరియు ప్రాజెక్ట్ ఖర్చుల కోసం ₹40,000 JSW ఉడాన్ గ్రాంట్."
+      }
+    }
+  },
+  {
+    "id": "lic-golden-jubilee",
+    "title": "LIC Golden Jubilee Scholarship Scheme",
+    "category": "Need-Based",
+    "schemeType": "Public Enterprise",
+    "administeringBody": "Life Insurance Corporation of India (LIC)",
+    "awardAmount": 20000,
+    "awardFormatted": "₹20,000 / year",
+    "awardDetails": "₹20,000 per year paid in three quarterly installments to economically weaker students pursuing higher education.",
+    "deadlineDaysFromNow": 17,
+    "portalUrl": "https://licindia.in/golden-jubilee-scholarship",
+    "portalName": "LIC India Official Portal",
+    "isGovernment": false,
+    "policyConflictGroup": "PUBLIC_ENTERPRISE",
+    "dualAvailingPolicy": "Can be availed alongside state tuition reimbursements.",
+    "eligibility": {
+      "genders": ["Female", "Male", "Other"],
+      "castes": ["General", "OBC", "SC", "ST", "EWS"],
+      "states": ["ALL"],
+      "degrees": ["B.Tech", "B.E.", "MBBS", "B.Sc", "B.Com", "B.A.", "Diploma"],
+      "maxIncome": 250000,
+      "minGpa": 6.0,
+      "minPercentage": 60,
+      "specialConditions": "Must have passed Class 12th with at least 60% marks in previous academic year."
+    },
+    "requiredDocuments": [
+      "income_cert",
+      "marksheet_12th",
+      "bonafide_cert",
+      "bank_passbook",
+      "aadhaar_card"
+    ],
+    "renewalConditions": "Minimum 55% marks in degree examinations every year.",
+    "disbursementMode": "NEFT directly from LIC divisional office into student account.",
+    "translations": {
+      "hi": {
+        "title": "एलआईसी स्वर्ण जयंती छात्रवृत्ति योजना",
+        "summary": "आर्थिक रूप से कमजोर मेधावी विद्यार्थियों के लिए ₹20,000 प्रति वर्ष की राष्ट्रीय छात्रवृत्ति।"
+      },
+      "te": {
+        "title": "LIC గోల్డెన్ జూబ్లీ స్కాలర్‌షిప్ పథకం",
+        "summary": "ఆర్థికంగా వెనుకబడిన కుటుంబాల డిగ్రీ విద్యార్థులకు ఎల్ఐసి అందించే ₹20,000 ఆర్థిక భరోసా."
+      }
+    }
+  },
+  {
+    "id": "ongc-sc-st",
+    "title": "ONGC Foundation Scholarship for SC/ST Students",
+    "category": "Merit-Based",
+    "schemeType": "Public Enterprise",
+    "administeringBody": "Oil and Natural Gas Corporation (ONGC) Foundation",
+    "awardAmount": 48000,
+    "awardFormatted": "₹48,000 / year (₹4,000/month)",
+    "awardDetails": "Stipend of ₹4,000 per month for the full duration of professional undergraduate engineering and medical programs.",
+    "deadlineDaysFromNow": 8,
+    "portalUrl": "https://ongcscholar.org",
+    "portalName": "ONGC Scholars Portal",
+    "isGovernment": false,
+    "policyConflictGroup": "ONGC_FOUNDATION",
+    "dualAvailingPolicy": "Beneficiaries cannot draw scholarships from other corporate foundations simultaneously.",
+    "eligibility": {
+      "genders": ["Female", "Male", "Other"],
+      "castes": ["SC", "ST"],
+      "states": ["ALL"],
+      "degrees": ["B.Tech", "B.E.", "MBBS", "MBA"],
+      "maxIncome": 450000,
+      "minGpa": 6.0,
+      "minPercentage": 60,
+      "specialConditions": "Full-time student enrolled in 1st year of professional course in AICTE/UGC recognized college."
+    },
+    "requiredDocuments": [
+      "caste_cert",
+      "income_cert",
+      "marksheet_12th",
+      "bonafide_cert",
+      "bank_passbook"
+    ],
+    "renewalConditions": "Maintain minimum 60% or 6.0 CGPA throughout course duration.",
+    "disbursementMode": "Annual electronic payment into student savings bank account.",
+    "translations": {
+      "hi": {
+        "title": "ओएनजीसी एससी/एसटी मेधावी छात्रवृत्ति",
+        "summary": "इंजीनियरिंग एवं मेडिकल के एससी/एसटी छात्रों को ₹48,000 प्रति वर्ष का ओएनजीसी अनुदान।"
+      },
+      "te": {
+        "title": "ONGC SC/ST ఇంజనీరింగ్ స్కాలర్‌షిప్",
+        "summary": "ఎస్సీ, ఎస్టీ ఇంజనీరింగ్, మెడికల్ విద్యార్థులకు ఏటా ₹48,000 ఓఎన్‌జీసీ స్కాలర్‌షిప్."
+      }
+    }
+  },
+  {
+    "id": "ongc-obc",
+    "title": "ONGC Foundation Scholarship for OBC Category",
+    "category": "Merit-Based",
+    "schemeType": "Public Enterprise",
+    "administeringBody": "ONGC Foundation",
+    "awardAmount": 48000,
+    "awardFormatted": "₹48,000 / year (₹4,000/month)",
+    "awardDetails": "Disbursement of ₹48,000 annually to support OBC students enrolled in 1st year Engineering, MBBS, Geology or MBA.",
+    "deadlineDaysFromNow": 8,
+    "portalUrl": "https://ongcscholar.org",
+    "portalName": "ONGC Scholars Portal",
+    "isGovernment": false,
+    "policyConflictGroup": "ONGC_FOUNDATION",
+    "dualAvailingPolicy": "Cannot be combined with other corporate grants.",
+    "eligibility": {
+      "genders": ["Female", "Male", "Other"],
+      "castes": ["OBC"],
+      "states": ["ALL"],
+      "degrees": ["B.Tech", "B.E.", "MBBS", "MBA"],
+      "maxIncome": 200000,
+      "minGpa": 6.0,
+      "minPercentage": 60,
+      "specialConditions": "Non-Creamy Layer OBC certificate mandatory; family annual income must not exceed ₹2 Lakhs."
+    },
+    "requiredDocuments": [
+      "caste_cert",
+      "income_cert",
+      "marksheet_12th",
+      "bonafide_cert",
+      "bank_passbook"
+    ],
+    "renewalConditions": "Minimum 60% aggregate marks in annual semester exams.",
+    "disbursementMode": "Direct bank transfer.",
+    "translations": {
+      "hi": {
+        "title": "ओएनजीसी ओबीसी छात्रवृत्ति योजना",
+        "summary": "ओबीसी (नॉन-क्रीमी लेयर) तकनीकी विद्यार्थियों के लिए ₹48,000 वार्षिक सहायता।"
+      },
+      "te": {
+        "title": "ONGC OBC విద్యార్థుల స్కాలర్‌షిప్",
+        "summary": "బీసీ / ఓబీసీ విద్యార్థుల కోసం ONGC అందించే ₹48,000 వార్షిక స్కాలర్‌షిప్."
+      }
+    }
+  },
+  {
+    "id": "santoor-women",
+    "title": "Santoor Scholarship for Young Women",
+    "category": "Women in STEM",
+    "schemeType": "Private CSR",
+    "administeringBody": "Wipro Consumer Care and Wipro Cares",
+    "awardAmount": 24000,
+    "awardFormatted": "₹24,000 / year",
+    "awardDetails": "₹24,000 per annum until completion of course for underprivileged girls hailing from Andhra Pradesh, Telangana, or Karnataka.",
+    "deadlineDaysFromNow": 10,
+    "portalUrl": "https://santoorscholarship.com",
+    "portalName": "Santoor Scholarship Portal",
+    "isGovernment": false,
+    "policyConflictGroup": "PRIVATE_WIPRO",
+    "dualAvailingPolicy": "Completely open; students may combine with state reimbursement schemes.",
+    "eligibility": {
+      "genders": ["Female"],
+      "castes": ["General", "OBC", "SC", "ST", "EWS"],
+      "states": ["Telangana", "Andhra Pradesh", "Karnataka"],
+      "degrees": ["B.Tech", "B.E.", "B.Sc", "B.Com", "B.A."],
+      "maxIncome": 200000,
+      "minGpa": 5.5,
+      "minPercentage": 55,
+      "specialConditions": "Must have passed Class 10th and 12th from a local government school/junior college in AP, TS, or Karnataka."
+    },
+    "requiredDocuments": [
+      "income_cert",
+      "marksheet_10th",
+      "marksheet_12th",
+      "bonafide_cert",
+      "bank_passbook"
+    ],
+    "renewalConditions": "Passing certificate for each consecutive academic year.",
+    "disbursementMode": "Direct wire to student bank account.",
+    "translations": {
+      "hi": {
+        "title": "संतूर महिला छात्रवृत्ति योजना",
+        "summary": "सरकारी स्कूलों से पढ़ी आंध्र, तेलंगाना और कर्नाटक की छात्राओं के लिए ₹24,000 की वार्षिक सहायता।"
+      },
+      "te": {
+        "title": "సంతూర్ మహిళా స్కాలర్‌షిప్",
+        "summary": "తెలంగాణ, ఏపీ, కర్ణాటక ప్రభుత్వ కళాశాలల్లో ఇంటర్ చదివిన విద్యార్థినులకు విప్రో ఏటా ₹24,000 గ్రాంట్."
+      }
+    }
+  },
+  {
+    "id": "siemens-scholarship",
+    "title": "Siemens Scholarship Program for Engineering Students",
+    "category": "Women in STEM",
+    "schemeType": "Corporate CSR",
+    "administeringBody": "Siemens India CSR",
+    "awardAmount": 70000,
+    "awardFormatted": "100% Tuition Fee + ₹50,000 Allowance",
+    "awardDetails": "Covers 100% tuition fees, book allowances, transport allowance, and provides German engineering industrial internship/mentorship.",
+    "deadlineDaysFromNow": 6,
+    "portalUrl": "https://www.siemens.co.in/en/home/company/sustainability/corporate-citizenship/siemens-scholarship-program.html",
+    "portalName": "Siemens India Citizenship Portal",
+    "isGovernment": false,
+    "policyConflictGroup": "PRIVATE_SIEMENS",
+    "dualAvailingPolicy": "Cannot accept duplicate corporate industry scholarships simultaneously.",
+    "eligibility": {
+      "genders": ["Female", "Male"],
+      "castes": ["General", "OBC", "SC", "ST", "EWS"],
+      "states": ["ALL"],
+      "degrees": ["B.Tech", "B.E."],
+      "maxIncome": 200000,
+      "minGpa": 8.0,
+      "minPercentage": 75,
+      "specialConditions": "1st year engineering student in government/aided engineering college. 50% seats reserved for female candidates."
+    },
+    "requiredDocuments": [
+      "income_cert",
+      "marksheet_12th",
+      "bonafide_cert",
+      "fee_receipt",
+      "bank_passbook"
+    ],
+    "renewalConditions": "Maintaining first-class marks without backlogs and attending Siemens summer development camps.",
+    "disbursementMode": "College tuition fees paid directly to institute; living allowances transferred to student.",
+    "translations": {
+      "hi": {
+        "title": "सीमेंस इंजीनियरिंग छात्रवृत्ति कार्यक्रम",
+        "summary": "सरकारी इंजीनियरिंग कॉलेजों के मेधावी छात्रों के लिए पूर्ण ट्यूशन फीस और इंटर्नशिप कार्यक्रम।"
+      },
+      "te": {
+        "title": "సీమెన్స్ ఇంజనీరింగ్ స్కాలర్‌షిప్ ప్రోగ్రామ్",
+        "summary": "ప్రభుత్వ ఇంజనీరింగ్ కళాశాల విద్యార్థులకు పూర్తి ఫీజుతో పాటు జర్మన్ సాంకేతిక శిక్షణ."
+      }
+    }
+  },
+  {
+    "id": "aicte-swanath",
+    "title": "AICTE Swanath Scholarship Scheme",
+    "category": "Government",
+    "schemeType": "Government",
+    "administeringBody": "AICTE, Ministry of Education",
+    "awardAmount": 50000,
+    "awardFormatted": "₹50,000 / year",
+    "awardDetails": "₹50,000 per annum for orphans, wards of parents died due to Covid-19, or wards of Armed Forces martyrs.",
+    "deadlineDaysFromNow": 15,
+    "portalUrl": "https://scholarships.gov.in",
+    "portalName": "National Scholarship Portal",
+    "isGovernment": true,
+    "policyConflictGroup": "CENTRAL_GOVT_SCHEME",
+    "dualAvailingPolicy": "Cannot be combined with Pragati or Saksham schemes.",
+    "eligibility": {
+      "genders": ["Female", "Male", "Other"],
+      "castes": ["General", "OBC", "SC", "ST", "EWS"],
+      "states": ["ALL"],
+      "degrees": ["B.Tech", "B.E.", "Diploma"],
+      "maxIncome": 800000,
+      "minGpa": 5.0,
+      "minPercentage": 50,
+      "specialConditions": "Candidate must be an orphan, or lost both parents, or child of armed forces personnel martyr."
+    },
+    "requiredDocuments": [
+      "death_cert_parents",
+      "bonafide_cert",
+      "income_cert",
+      "marksheet_prev_year",
+      "bank_passbook"
+    ],
+    "renewalConditions": "Annual promotion without disciplinary suspension.",
+    "disbursementMode": "DBT via PFMS directly to student bank account.",
+    "translations": {
+      "hi": {
+        "title": "एआईसीटीई स्वनाथ छात्रवृत्ति योजना",
+        "summary": "अनाथ विद्यार्थियों और सशस्त्र बलों के शहीदों के बच्चों के लिए ₹50,000 प्रति वर्ष की विशेष सहायता।"
+      },
+      "te": {
+        "title": "AICTE స్వనాథ్ స్కాలర్‌షిప్ పథకం",
+        "summary": "అనాథలు మరియు అమరవీరుల పిల్లల ఇంజనీరింగ్ చదువుల కోసం AICTE అందించే ₹50,000 గ్రాంట్."
+      }
+    }
+  },
+  {
+    "id": "up-post-matric",
+    "title": "Uttar Pradesh Post Matric Scholarship Scheme",
+    "category": "Government",
+    "schemeType": "State Government",
+    "administeringBody": "Social Welfare & Backward Classes Dept, Government of Uttar Pradesh",
+    "awardAmount": 30000,
+    "awardFormatted": "Full Non-Refundable Fee Reimbursement",
+    "awardDetails": "Complete reimbursement of tuition fees fixed by state fee regulatory committee plus maintenance allowance.",
+    "deadlineDaysFromNow": 21,
+    "portalUrl": "https://scholarship.up.gov.in",
+    "portalName": "UP Scholarship e-Portal",
+    "isGovernment": true,
+    "policyConflictGroup": "STATE_EPASS_SCHEME",
+    "dualAvailingPolicy": "Cannot claim duplicate tuition fees from central government schemes.",
+    "eligibility": {
+      "genders": ["Female", "Male", "Other"],
+      "castes": ["General", "OBC", "SC", "ST", "EWS"],
+      "states": ["Uttar Pradesh"],
+      "degrees": ["B.Tech", "B.E.", "MBBS", "B.Sc", "B.Com", "B.A.", "Diploma"],
+      "maxIncome": 200000,
+      "minGpa": 5.0,
+      "minPercentage": 50,
+      "specialConditions": "Uttar Pradesh domicile. Institute must be registered on UP Scholarship Master Database."
+    },
+    "requiredDocuments": [
+      "income_cert",
+      "caste_cert",
+      "domicile_cert",
+      "bonafide_cert",
+      "bank_passbook"
+    ],
+    "renewalConditions": "Passing marks and minimum 75% biometric attendance.",
+    "disbursementMode": "Direct credit to Aadhaar seeded bank account through UP State Treasury.",
+    "translations": {
+      "hi": {
+        "title": "उत्तर प्रदेश दशमोत्तर (पोस्ट-मैट्रिक) छात्रवृत्ति",
+        "summary": "उत्तर प्रदेश के सामान्य, ओबीसी और एससी/एसटी छात्रों के लिए सम्पूर्ण शुल्क प्रतिपूर्ति।"
+      },
+      "te": {
+        "title": "ఉత్తర ప్రదేశ్ పోస్ట్ మెట్రిక్ స్కాలర్‌షిప్",
+        "summary": "యూపీ రాష్ట్ర డొమిసైల్ కలిగిన విద్యార్థుల ఉన్నత చదువుల కోసం పూర్తి ఫీజు రీయింబర్స్‌మెంట్."
+      }
+    }
+  },
+  {
+    "id": "sbi-asha",
+    "title": "SBI Foundation Asha Scholarship for Higher Education",
+    "category": "Need-Based",
+    "schemeType": "Corporate CSR",
+    "administeringBody": "SBI Foundation (State Bank of India CSR)",
+    "awardAmount": 50000,
+    "awardFormatted": "Up to ₹50,000 / year",
+    "awardDetails": "Financial support to cover educational expenses for top 100 NIRF-ranked premier college students from low-income families.",
+    "deadlineDaysFromNow": 14,
+    "portalUrl": "https://www.sbifoundation.in",
+    "portalName": "SBI Foundation Portal",
+    "isGovernment": false,
+    "policyConflictGroup": "SBI_FOUNDATION",
+    "dualAvailingPolicy": "Non-conflicting private grant.",
+    "eligibility": {
+      "genders": ["Female", "Male", "Other"],
+      "castes": ["General", "OBC", "SC", "ST", "EWS"],
+      "states": ["ALL"],
+      "degrees": ["B.Tech", "B.E.", "MBBS", "MBA"],
+      "maxIncome": 300000,
+      "minGpa": 7.5,
+      "minPercentage": 75,
+      "specialConditions": "Enrolled in top 100 NIRF ranked colleges or IITs/NITs/AIIMS."
+    },
+    "requiredDocuments": [
+      "income_cert",
+      "marksheet_prev_year",
+      "bonafide_cert",
+      "fee_receipt",
+      "bank_passbook"
+    ],
+    "renewalConditions": "Annual submission of academic scorecard with minimum 7.0 CGPA.",
+    "disbursementMode": "Direct account transfer into student's SBI bank account.",
+    "translations": {
+      "hi": {
+        "title": "एसबीआई फाउंडेशन आशा छात्रवृत्ति",
+        "summary": "शीर्ष एनआईआरएफ संस्थानों में पढ़ रहे निर्धन विद्यार्थियों को ₹50,000 की वित्तीय सहायता।"
+      },
+      "te": {
+        "title": "SBI ఫౌండేషన్ ఆశా స్కాలర్‌షిప్",
+        "summary": "టాప్ NIRF ఇంజనీరింగ్ కాలేజీల్లో చదువుతున్న పేద విద్యార్థులకు ₹50,000 ఎస్బీఐ ఆశా గ్రాంట్."
+      }
+    }
+  },
+  {
+    "id": "pmss-capf",
+    "title": "Prime Minister's Scholarship Scheme (PMSS) for CAPF & AR",
+    "category": "Government",
+    "schemeType": "Government",
+    "administeringBody": "Welfare and Rehabilitation Board (WARB), Ministry of Home Affairs",
+    "awardAmount": 36000,
+    "awardFormatted": "₹36,000 / year (Girls), ₹30,000 / year (Boys)",
+    "awardDetails": "Monthly stipend of ₹3,000 for girls and ₹2,500 for boys to encourage higher technical and professional education for wards of police/paramilitary personnel.",
+    "deadlineDaysFromNow": 25,
+    "portalUrl": "https://scholarships.gov.in",
+    "portalName": "National Scholarship Portal",
+    "isGovernment": true,
+    "policyConflictGroup": "CENTRAL_GOVT_SCHEME",
+    "dualAvailingPolicy": "Cannot be combined with state scholarships providing tuition fees.",
+    "eligibility": {
+      "genders": ["Female", "Male"],
+      "castes": ["General", "OBC", "SC", "ST", "EWS"],
+      "states": ["ALL"],
+      "degrees": ["B.Tech", "B.E.", "MBBS", "BCA", "BBA", "MBA"],
+      "maxIncome": 1000000,
+      "minGpa": 6.0,
+      "minPercentage": 60,
+      "specialConditions": "Dependent wards of deceased/ex-servicemen or serving Central Armed Police Forces (CRPF, BSF, CISF, ITBP, SSB)."
+    },
+    "requiredDocuments": [
+      "capf_discharge_service_cert",
+      "bonafide_cert",
+      "marksheet_12th",
+      "aadhaar_card",
+      "bank_passbook"
+    ],
+    "renewalConditions": "Minimum 50% marks in each semester without pending reappears.",
+    "disbursementMode": "DBT via PFMS directly to student bank account.",
+    "translations": {
+      "hi": {
+        "title": "प्रधानमंत्री छात्रवृत्ति योजना (सीएपीएफ एवं असम राइफल्स)",
+        "summary": "सशस्त्र अर्धसैनिक बलों के जवानों के बच्चों के लिए ₹30,000-₹36,000 वार्षिक छात्रवृत्ति।"
+      },
+      "te": {
+        "title": "ప్రధానమంత్రి స్కాలర్‌షిప్ పథకం (PMSS)",
+        "summary": "కేంద్ర సాయుధ పోలీసు బలగాల (CAPF) జవాన్ల పిల్లల కోసం ₹36,000 వార్షిక స్కాలర్‌షిప్."
+      }
+    }
+  },
+  {
+    "id": "begum-hazrat-mahal",
+    "title": "Begum Hazrat Mahal National Scholarship for Minority Girls",
+    "category": "Government",
+    "schemeType": "Government",
+    "administeringBody": "Maulana Azad Education Foundation, Ministry of Minority Affairs",
+    "awardAmount": 12000,
+    "awardFormatted": "₹12,000 / year",
+    "awardDetails": "Direct grant to cover academic fees, stationery, and hostel expenses for girl students belonging to notified minority communities.",
+    "deadlineDaysFromNow": 16,
+    "portalUrl": "https://scholarships.gov.in",
+    "portalName": "National Scholarship Portal",
+    "isGovernment": true,
+    "policyConflictGroup": "CENTRAL_GOVT_SCHEME",
+    "dualAvailingPolicy": "Cannot receive other central minority scholarships simultaneously.",
+    "eligibility": {
+      "genders": ["Female"],
+      "castes": ["Minority", "OBC", "General"],
+      "states": ["ALL"],
+      "degrees": ["B.Tech", "B.E.", "B.Sc", "B.Com", "B.A."],
+      "maxIncome": 200000,
+      "minGpa": 5.5,
+      "minPercentage": 55,
+      "specialConditions": "Girl students belonging to Muslim, Christian, Sikh, Buddhist, Jain, or Parsi communities."
+    },
+    "requiredDocuments": [
+      "minority_community_cert",
+      "income_cert",
+      "bonafide_cert",
+      "marksheet_prev_year",
+      "bank_passbook"
+    ],
+    "renewalConditions": "Promoted to subsequent academic year with minimum 50% marks.",
+    "disbursementMode": "DBT via PFMS directly to student bank account.",
+    "translations": {
+      "hi": {
+        "title": "बेगम हज़रत महल राष्ट्रीय बालिका छात्रवृत्ति",
+        "summary": "अल्पसंख्यक समुदाय की छात्राओं के लिए ₹12,000 प्रति वर्ष की प्रोत्साहन राशि।"
+      },
+      "te": {
+        "title": "బేగం హజ్రత్ మహల్ మైనారిటీ బాలికల స్కాలర్‌షిప్",
+        "summary": "మైనారిటీ కమ్యూనిటీ బాలికల ఉన్నత చదువుల కోసం కేంద్ర మైనారిటీ వ్యవహారాల మంత్రిత్వ శాఖ స్కాలర్‌షిప్."
+      }
+    }
+  },
+  {
+    "id": "loreal-young-women-science",
+    "title": "L'Oréal India For Young Women In Science Scholarship",
+    "category": "Women in STEM",
+    "schemeType": "Corporate CSR",
+    "administeringBody": "L'Oréal India Foundation",
+    "awardAmount": 250000,
+    "awardFormatted": "Up to ₹2,50,000",
+    "awardDetails": "Disbursed in equal annual installments over the course of graduation in pure or applied sciences, engineering, biotechnology, or medicine.",
+    "deadlineDaysFromNow": 30,
+    "portalUrl": "https://www.loreal.com/en/india/pages/commitments-india/for-young-women-in-science-programme/",
+    "portalName": "L'Oréal India Portal",
+    "isGovernment": false,
+    "policyConflictGroup": "PRIVATE_LOREAL",
+    "dualAvailingPolicy": "Can be held alongside state fee waivers as merit excellence grant.",
+    "eligibility": {
+      "genders": ["Female"],
+      "castes": ["General", "OBC", "SC", "ST", "EWS"],
+      "states": ["ALL"],
+      "degrees": ["B.Tech", "B.E.", "MBBS", "B.Sc"],
+      "maxIncome": 600000,
+      "minGpa": 8.5,
+      "minPercentage": 85,
+      "specialConditions": "Must have secured minimum 85% in PCB/PCM in Class 12 board examinations."
+    },
+    "requiredDocuments": [
+      "income_cert",
+      "marksheet_12th",
+      "bonafide_cert",
+      "aadhaar_card",
+      "bank_passbook"
+    ],
+    "renewalConditions": "Annual academic audit requiring at least 7.5 CGPA in university examinations.",
+    "disbursementMode": "Direct wire to verified student bank account.",
+    "translations": {
+      "hi": {
+        "title": "लोरियल इंडिया महिला विज्ञान छात्रवृत्ति",
+        "summary": "विज्ञान और इंजीनियरिंग में अध्ययनरत प्रतिभावान छात्राओं को ₹2,50,000 का प्रतिष्ठित अनुदान।"
+      },
+      "te": {
+        "title": "లోరియల్ ఇండియా యంగ్ విమెన్ ఇన్ సైన్స్ స్కాలర్‌షిప్",
+        "summary": "సైన్స్, ఇంజనీరింగ్ విభాగాల్లో చేరిన ప్రతిభావంతులైన యువతులకు ₹2.5 లక్షల లోరియల్ గ్రాంట్."
+      }
+    }
+  },
+  {
+    "id": "adobe-wit",
+    "title": "Adobe India Women-in-Technology Scholarship",
+    "category": "Women in STEM",
+    "schemeType": "Corporate CSR",
+    "administeringBody": "Adobe Research & University Relations",
+    "awardAmount": 200000,
+    "awardFormatted": "Full Tuition + ₹1,00,000 Travel Grant + Internship",
+    "awardDetails": "Covers tuition fees for the academic year, fully paid summer internship at Adobe India, and travel funding to Grace Hopper Celebration India.",
+    "deadlineDaysFromNow": 35,
+    "portalUrl": "https://research.adobe.com/scholarship/adobe-india-women-in-technology-scholarship/",
+    "portalName": "Adobe Research India",
+    "isGovernment": false,
+    "policyConflictGroup": "PRIVATE_ADOBE",
+    "dualAvailingPolicy": "No clash with government financial aid.",
+    "eligibility": {
+      "genders": ["Female"],
+      "castes": ["General", "OBC", "SC", "ST", "EWS"],
+      "states": ["ALL"],
+      "degrees": ["B.Tech", "B.E."],
+      "maxIncome": 2500000,
+      "minGpa": 8.5,
+      "minPercentage": 85,
+      "specialConditions": "Female student enrolled in computer science, software engineering, or related computing branches."
+    },
+    "requiredDocuments": [
+      "resume",
+      "bonafide_cert",
+      "marksheet_prev_year",
+      "recommendation_letter",
+      "statement_of_purpose"
+    ],
+    "renewalConditions": "Single year scholarship award with direct pre-placement internship opportunity.",
+    "disbursementMode": "Tuition transferred to institution, allowance to student account.",
+    "translations": {
+      "hi": {
+        "title": "एडोब विमेन-इन-टेक्नोलॉजी छात्रवृत्ति",
+        "summary": "कंप्यूटर साइंस इंजीनियरिंग छात्राओं के लिए ट्यूशन फीस, ₹1,00,000 ग्रांट और एडोब इंटर्नशिप।"
+      },
+      "te": {
+        "title": "అడోబ్ ఉమెన్-ఇన్-టెక్నాలజీ స్కాలర్‌షిప్",
+        "summary": "కంప్యూటర్ సైన్స్ చదువుతున్న మహిళా ఇంజనీరింగ్ విద్యార్థులకు ట్యూషన్ ఫీజు మరియు అడోబ్ ఇంటర్న్‌షిప్."
+      }
+    }
+  },
+  {
+    "id": "google-generation-apac",
+    "title": "Google Generation Scholarship (APAC)",
+    "category": "Women in STEM",
+    "schemeType": "Corporate CSR",
+    "administeringBody": "Google Education & Diversity Outreach",
+    "awardAmount": 200000,
+    "awardFormatted": "₹2,00,000 ($2,500 USD)",
+    "awardDetails": "Direct grant of $2,500 USD (approx ₹2,00,000) for tuition, books, and technology supplies, plus exclusive retreat with Google engineers.",
+    "deadlineDaysFromNow": 42,
+    "portalUrl": "https://buildyourfuture.withgoogle.com/scholarships/generation-google-scholarship-apac",
+    "portalName": "Build Your Future with Google",
+    "isGovernment": false,
+    "policyConflictGroup": "PRIVATE_GOOGLE",
+    "dualAvailingPolicy": "Can be held simultaneously with any government scholarship.",
+    "eligibility": {
+      "genders": ["Female"],
+      "castes": ["General", "OBC", "SC", "ST", "EWS"],
+      "states": ["ALL"],
+      "degrees": ["B.Tech", "B.E."],
+      "maxIncome": 2500000,
+      "minGpa": 8.0,
+      "minPercentage": 80,
+      "specialConditions": "Women pursuing computer science, computer engineering, or closely related technical field with demonstrated leadership."
+    },
+    "requiredDocuments": [
+      "resume",
+      "bonafide_cert",
+      "marksheet_prev_year",
+      "essay_responses"
+    ],
+    "renewalConditions": "One-time award per degree level; alumni access to Google mentorship community.",
+    "disbursementMode": "Wire transfer directly to scholar's personal account via IIE (Institute of International Education).",
+    "translations": {
+      "hi": {
+        "title": "गूगल जेनरेशन स्कॉलरशिप (एशिया-प्रशांत)",
+        "summary": "कंप्यूटर साइंस में महिला नेतृत्व को बढ़ावा देने हेतु गूगल द्वारा ₹2,00,000 ($2,500) का पुरस्कार।"
+      },
+      "te": {
+        "title": "గూగుల్ జనరేషన్ స్కాలర్‌షిప్ (APAC)",
+        "summary": "కంప్యూటర్ సైన్స్ మహిళా విద్యార్థులకు గూగుల్ అందించే ₹2,00,000 అంతర్జాతీయ మెరిట్ గ్రాంట్."
+      }
+    }
+  },
+  {
+    "id": "narotam-sekhsaria-ug",
+    "title": "Narotam Sekhsaria Foundation Undergraduate Scholarship",
+    "category": "Merit-Based",
+    "schemeType": "Private Foundation",
+    "administeringBody": "Narotam Sekhsaria Foundation",
+    "awardAmount": 100000,
+    "awardFormatted": "Up to ₹1,00,000",
+    "awardDetails": "Merit scholarship and interest-free loan scholarships for undergraduate students pursuing engineering and applied sciences.",
+    "deadlineDaysFromNow": 27,
+    "portalUrl": "https://pg.nsfoundation.co.in",
+    "portalName": "NS Foundation Portal",
+    "isGovernment": false,
+    "policyConflictGroup": "PRIVATE_NSF",
+    "dualAvailingPolicy": "Permissible to combine with state tuition waivers.",
+    "eligibility": {
+      "genders": ["Female", "Male", "Other"],
+      "castes": ["General", "OBC", "SC", "ST", "EWS"],
+      "states": ["ALL"],
+      "degrees": ["B.Tech", "B.E.", "MBBS"],
+      "maxIncome": 600000,
+      "minGpa": 8.5,
+      "minPercentage": 80,
+      "specialConditions": "Demonstrated academic excellence in top national institutes like IITs, NITs, BITS, and State Premier Universities."
+    },
+    "requiredDocuments": [
+      "income_cert",
+      "marksheet_12th",
+      "bonafide_cert",
+      "recommendation_letter",
+      "bank_passbook"
+    ],
+    "renewalConditions": "Annual transcript verification with minimum 8.0 CGPA.",
+    "disbursementMode": "Direct wire to verified student bank account.",
+    "translations": {
+      "hi": {
+        "title": "नरोत्तम सेखसरिया फाउंडेशन स्नातक छात्रवृत्ति",
+        "summary": "प्रतिष्ठित तकनीकी संस्थानों के मेधावी विद्यार्थियों के लिए ₹1,00,000 तक की छात्रवृत्ति।"
+      },
+      "te": {
+        "title": "నరోత్తమ్ సేఖ్‌సారియా ఫౌండేషన్ స్కాలర్‌షిప్",
+        "summary": "టాప్ ఇంజనీరింగ్ కాలేజీల్లో చదువుతున్న మెరిట్ విద్యార్థులకు ₹1,00,000 ఫౌండేషన్ గ్రాంట్."
+      }
+    }
+  },
+  {
+    "id": "federal-bank-hormis",
+    "title": "Federal Bank Hormis Memorial Foundation Scholarship",
+    "category": "Need-Based",
+    "schemeType": "Corporate CSR",
+    "administeringBody": "Federal Bank Hormis Memorial Foundation",
+    "awardAmount": 100000,
+    "awardFormatted": "100% Tuition Fees + Hostel Expenses",
+    "awardDetails": "Full tuition fees and reimbursable hostel expenses for students from Kerala, Tamil Nadu, Karnataka, and Maharashtra.",
+    "deadlineDaysFromNow": 11,
+    "portalUrl": "https://www.federalbank.co.in/corporate-social-responsibility",
+    "portalName": "Federal Bank CSR Portal",
+    "isGovernment": false,
+    "policyConflictGroup": "PRIVATE_FEDERAL",
+    "dualAvailingPolicy": "Cannot be combined with another corporate tuition reimbursement.",
+    "eligibility": {
+      "genders": ["Female", "Male", "Other"],
+      "castes": ["General", "OBC", "SC", "ST", "EWS"],
+      "states": ["Kerala", "Tamil Nadu", "Karnataka", "Maharashtra"],
+      "degrees": ["B.Tech", "B.E.", "MBBS", "B.Sc"],
+      "maxIncome": 300000,
+      "minGpa": 7.0,
+      "minPercentage": 70,
+      "specialConditions": "Admitted on merit under government quota in recognized colleges."
+    },
+    "requiredDocuments": [
+      "income_cert",
+      "domicile_cert",
+      "bonafide_cert",
+      "fee_receipt",
+      "bank_passbook"
+    ],
+    "renewalConditions": "Passing all subjects on first attempt with minimum 65% aggregate.",
+    "disbursementMode": "Direct credit to college fee account via Federal Bank branch.",
+    "translations": {
+      "hi": {
+        "title": "फेडरल बैंक हॉर्मिस मेमोरियल छात्रवृत्ति",
+        "summary": "केरल, तमिलनाडु, कर्नाटक और महाराष्ट्र के मेधावी गरीब छात्रों के लिए संपूर्ण ट्यूशन एवं छात्रावास शुल्क।"
+      },
+      "te": {
+        "title": "ఫెడరల్ బ్యాంక్ హార్మిస్ మెమోరియల్ స్కాలర్‌షిప్",
+        "summary": "దక్షిణాది మరియు మహారాష్ట్ర విద్యార్థుల కోసం పూర్తి కాలేజీ ఫీజు మరియు హాస్టల్ ఖర్చుల ఫెడరల్ గ్రాంట్."
+      }
+    }
+  },
+  {
+    "id": "post-matric-obc",
+    "title": "Central Post Matric Scholarship for OBC / EBC Students",
+    "category": "Government",
+    "schemeType": "Government",
+    "administeringBody": "Ministry of Social Justice and Empowerment, Govt of India",
+    "awardAmount": 25000,
+    "awardFormatted": "₹25,000 / year + Study Allowance",
+    "awardDetails": "Tuition fees reimbursement and monthly maintenance stipend for Other Backward Classes and Economically Backward Classes.",
+    "deadlineDaysFromNow": 23,
+    "portalUrl": "https://scholarships.gov.in",
+    "portalName": "National Scholarship Portal",
+    "isGovernment": true,
+    "policyConflictGroup": "CENTRAL_POST_MATRIC",
+    "dualAvailingPolicy": "Cannot be availed if student receives state post-matric scholarship.",
+    "eligibility": {
+      "genders": ["Female", "Male", "Other"],
+      "castes": ["OBC", "EWS"],
+      "states": ["ALL"],
+      "degrees": ["B.Tech", "B.E.", "MBBS", "B.Sc", "B.Com", "B.A.", "Diploma"],
+      "maxIncome": 250000,
+      "minGpa": 5.0,
+      "minPercentage": 50,
+      "specialConditions": "Non-Creamy Layer OBC certificate required."
+    },
+    "requiredDocuments": [
+      "caste_cert",
+      "income_cert",
+      "bonafide_cert",
+      "domicile_cert",
+      "bank_passbook"
+    ],
+    "renewalConditions": "Annual progression to next higher semester without repeat year.",
+    "disbursementMode": "DBT via PFMS into student's Aadhaar linked bank account.",
+    "translations": {
+      "hi": {
+        "title": "केंद्रीय ओबीसी एवं ईबीसी पोस्ट-मैट्रिक छात्रवृत्ति",
+        "summary": "ओबीसी एवं ईबीसी वर्ग के विद्यार्थियों के लिए केंद्र प्रायोजित शिक्षण शुल्क और मासिक निर्वाह भत्ता।"
+      },
+      "te": {
+        "title": "కేంద్ర ఓబీసీ / ఈబీసీ పోస్ట్ మెట్రిక్ స్కాలర్‌షిప్",
+        "summary": "కేంద్ర సామాజిక న్యాయ మంత్రిత్వ శాఖ ఆధ్వర్యంలో బీసీ విద్యార్థులకు వార్షిక ఫీజు మరియు భత్యం."
+      }
+    }
+  },
+  {
+    "id": "ugc-single-girl-child",
+    "title": "Indira Gandhi PG Scholarship for Single Girl Child",
+    "category": "Women in STEM",
+    "schemeType": "Government",
+    "administeringBody": "University Grants Commission (UGC), Ministry of Education",
+    "awardAmount": 36200,
+    "awardFormatted": "₹36,200 / year (₹3,100/month)",
+    "awardDetails": "Monthly stipend of ₹3,100 for 10 months each year for two years to single girl child pursuing regular master's degrees.",
+    "deadlineDaysFromNow": 33,
+    "portalUrl": "https://scholarships.gov.in",
+    "portalName": "National Scholarship Portal",
+    "isGovernment": true,
+    "policyConflictGroup": "CENTRAL_GOVT_SCHEME",
+    "dualAvailingPolicy": "Cannot be combined with other UGC research or PG fellowships.",
+    "eligibility": {
+      "genders": ["Female"],
+      "castes": ["General", "OBC", "SC", "ST", "EWS"],
+      "states": ["ALL"],
+      "degrees": ["M.Tech", "MBA", "B.Tech"],
+      "maxIncome": 1000000,
+      "minGpa": 6.0,
+      "minPercentage": 60,
+      "specialConditions": "Girl must be the only child in the family (or twin girls) enrolled in recognized regular degree."
+    },
+    "requiredDocuments": [
+      "single_girl_child_affidavit",
+      "bonafide_cert",
+      "marksheet_prev_year",
+      "aadhaar_card",
+      "bank_passbook"
+    ],
+    "renewalConditions": "Submission of 1st year PG marksheet showing pass status.",
+    "disbursementMode": "DBT via PFMS directly to student bank account.",
+    "translations": {
+      "hi": {
+        "title": "इंदिरा गांधी एकल बालिका (सिंगल गर्ल चाइल्ड) छात्रवृत्ति",
+        "summary": "परिवार की एकमात्र कन्या संतान के उच्च अध्ययन के लिए यूजीसी द्वारा ₹36,200 की वार्षिक सहायता।"
+      },
+      "te": {
+        "title": "ఇందిరా గాంధీ సింగిల్ గర్ల్ చైల్డ్ స్కాలర్‌షిప్ (UGC)",
+        "summary": "కుటుంబంలో ఏకైక కుమార్తె అయిన విద్యార్థినుల ఉన్నత చదువుల కోసం UGC ప్రత్యేక వార్షిక గ్రాంట్."
+      }
+    }
+  },
+  {
+    "id": "tamilnadu-pudhumai-penn",
+    "title": "Tamil Nadu Moovalur Ramamirtham Ammaiyar Higher Education Scheme (Pudhumai Penn)",
+    "category": "Women in STEM",
+    "schemeType": "State Government",
+    "administeringBody": "Social Welfare & Women Empowerment Dept, Government of Tamil Nadu",
+    "awardAmount": 12000,
+    "awardFormatted": "₹12,000 / year (₹1,000/month)",
+    "awardDetails": "Direct monthly deposit of ₹1,000 throughout degree or diploma studies to encourage female higher education.",
+    "deadlineDaysFromNow": 19,
+    "portalUrl": "https://www.pudhumaipenn.tn.gov.in",
+    "portalName": "Pudhumai Penn Portal",
+    "isGovernment": true,
+    "policyConflictGroup": "STATE_EPASS_SCHEME",
+    "dualAvailingPolicy": "Can be availed alongside other state post-matric tuition waivers as an additional living allowance.",
+    "eligibility": {
+      "genders": ["Female"],
+      "castes": ["General", "OBC", "SC", "ST", "EWS"],
+      "states": ["Tamil Nadu"],
+      "degrees": ["B.Tech", "B.E.", "MBBS", "B.Sc", "B.Com", "B.A.", "Diploma"],
+      "maxIncome": 1000000,
+      "minGpa": 5.0,
+      "minPercentage": 50,
+      "specialConditions": "Must have studied from Class 6 to 12 in Tamil Nadu Government schools."
+    },
+    "requiredDocuments": [
+      "govt_school_bonafide",
+      "domicile_cert",
+      "bonafide_cert",
+      "aadhaar_card",
+      "bank_passbook"
+    ],
+    "renewalConditions": "Regular college attendance and annual enrollment verification by college principal.",
+    "disbursementMode": "Direct monthly credit into student's bank account via electronic ECS.",
+    "translations": {
+      "hi": {
+        "title": "तमिलनाडु पुधुमाई पेन योजना",
+        "summary": "सरकारी स्कूल से पढ़ी छात्राओं के कॉलेज अध्ययन हेतु ₹1,000 प्रतिमाह की सीधी वित्तीय सहायता।"
+      },
+      "te": {
+        "title": "తమిళనాడు పుదుమై పెన్ పథకం",
+        "summary": "ప్రభుత్వ పాఠశాలల్లో చదివి కాలేజీలో చేరిన తమిళనాడు బాలికలకు నెలకు ₹1,000 ప్రత్యక్ష ఆర్థిక ప్రోత్సాహం."
+      }
+    }
+  }
+]

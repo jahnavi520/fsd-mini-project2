@@ -1,0 +1,158 @@
+{
+  "canonicalDocuments": [
+    {
+      "id": "income_cert",
+      "canonicalName": "Income Certificate",
+      "category": "Financial Proof",
+      "standardValidityDays": 365,
+      "requiresAnnualRenewal": true,
+      "description": "Proof of annual family income issued by competent revenue authority. In most Indian states, this certificate is valid only for one financial year and must be re-certified annually.",
+      "stateAliases": {
+        "Telangana": "MeeSeva Income Certificate (issued by Tahsildar)",
+        "Andhra Pradesh": "MeeSeva / Grama Ward Sachivalayam Income Certificate",
+        "Karnataka": "Nadakacheri Atalji Janasnehi Kendra Form-G Income Certificate",
+        "Maharashtra": "Aaple Sarkar Revenue Department Tahsildar Income Certificate",
+        "Uttar Pradesh": "e-District UP Aay Praman Patra (आय प्रमाण पत्र)",
+        "Tamil Nadu": "e-Sevai Revenue Administration Income Certificate",
+        "Default": "Sub-Divisional Magistrate (SDM) / Tehsildar Income Certificate"
+      },
+      "tips": "Must be dated after April 1st of current financial year. Check that the seal of the Revenue Inspector / Tahsildar and digital signature are clearly legible."
+    },
+    {
+      "id": "caste_cert",
+      "canonicalName": "Caste / Community Certificate",
+      "category": "Demographic Verification",
+      "standardValidityDays": 1095,
+      "requiresAnnualRenewal": false,
+      "description": "Proof of student's social category (SC, ST, OBC/BC, EWS) certifying non-creamy layer status where applicable.",
+      "stateAliases": {
+        "Telangana": "MeeSeva Integrated Caste & Community Certificate",
+        "Andhra Pradesh": "Grama Sachivalayam Community, Nativity and Date of Birth Certificate",
+        "Karnataka": "Nadakacheri Form-D / Form-F Caste Certificate",
+        "Maharashtra": "Sub-Divisional Officer (SDO) Caste & Caste Validity Certificate",
+        "Uttar Pradesh": "e-District Jati Praman Patra (जाति प्रमाण पत्र)",
+        "Tamil Nadu": "Revenue Department Permanent Community Certificate Card",
+        "Default": "Central / State Competent Revenue Authority Community Certificate"
+      },
+      "tips": "For OBC candidates, ensure it is the Non-Creamy Layer (OBC-NCL) version issued within the prescribed validity."
+    },
+    {
+      "id": "bonafide_cert",
+      "canonicalName": "Institutional Bonafide / Enrollment Certificate",
+      "category": "Academic Proof",
+      "standardValidityDays": 180,
+      "requiresAnnualRenewal": true,
+      "description": "Official letter issued on college letterhead signed by Principal/Dean certifying current semester active enrollment, roll number, and branch.",
+      "stateAliases": {
+        "Default": "College Principal / Registrar Bonafide Certificate with Official Seal"
+      },
+      "tips": "Must include student's admission year, course name, roll number, and state whether the student is hosteller or day scholar."
+    },
+    {
+      "id": "marksheet_12th",
+      "canonicalName": "Class 12th / Intermediate Marksheet",
+      "category": "Academic Proof",
+      "standardValidityDays": 9999,
+      "requiresAnnualRenewal": false,
+      "description": "Final consolidated marksheet/memorandum of marks from State Board, CBSE, ICSE, or equivalent pre-university examination.",
+      "stateAliases": {
+        "Telangana": "TS BIE Intermediate 2nd Year Marks Memo",
+        "Andhra Pradesh": "AP BIE Intermediate Marks Memo",
+        "Karnataka": "Karnataka Pre-University (PUC-II) Marks Card",
+        "Maharashtra": "Maharashtra State Board HSC Marksheet",
+        "Uttar Pradesh": "UP Board Intermediate Marks Certificate",
+        "Default": "Senior Secondary / Higher Secondary Board Examination Marksheet"
+      },
+      "tips": "Color scanned original or attested copy; ensure registration/hall ticket number and subjects are clearly visible."
+    },
+    {
+      "id": "marksheet_prev_year",
+      "canonicalName": "Previous Semester / Year Marksheet",
+      "category": "Academic Proof",
+      "standardValidityDays": 365,
+      "requiresAnnualRenewal": true,
+      "description": "University grade card / semester transcript indicating SGPA/CGPA and pass status in all subjects.",
+      "stateAliases": {
+        "Default": "University Examination Controller / College Autonomous Grade Card"
+      },
+      "tips": "Must show no uncleared backlogs for merit renewals."
+    },
+    {
+      "id": "domicile_cert",
+      "canonicalName": "Domicile / Nativity / Residence Certificate",
+      "category": "Demographic Verification",
+      "standardValidityDays": 1825,
+      "requiresAnnualRenewal": false,
+      "description": "Legal certificate establishing permanent residency in the respective state for state quota grants.",
+      "stateAliases": {
+        "Telangana": "MeeSeva Residence / Nativity Certificate or Study Certificates from Class 4 to 10",
+        "Andhra Pradesh": "AP Sachivalayam Nativity Certificate or 7 Years Continuous Study Certificate",
+        "Karnataka": "Nadakacheri Resident / Domicile Certificate",
+        "Maharashtra": "Age, Nationality and Domicile Certificate issued by Executive Magistrate",
+        "Uttar Pradesh": "e-District UP Nivas Praman Patra (निवास प्रमाण पत्र)",
+        "Default": "Tahsildar / Sub-Divisional Magistrate Domicile Certificate"
+      },
+      "tips": "In Telugu states (TS & AP), continuous study certificates from 4th to 10th standard are frequently accepted as alternative proof of local status."
+    },
+    {
+      "id": "bank_passbook",
+      "canonicalName": "Aadhaar-Seeded Bank Passbook / Cancelled Cheque",
+      "category": "Banking Verification",
+      "standardValidityDays": 9999,
+      "requiresAnnualRenewal": false,
+      "description": "First page of bank passbook or cancelled cheque in the student's name showing Account Number, IFSC code, and Aadhaar seeding status.",
+      "stateAliases": {
+        "Default": "Nationalized Bank Account Passbook (Aadhaar Seeded via NPCI)"
+      },
+      "tips": "Account must be in the student's own name (not joint, unless specifically allowed) and active with NPCI mapper enabled for DBT payments."
+    },
+    {
+      "id": "aadhaar_card",
+      "canonicalName": "Aadhaar Card / UIDAI Identification",
+      "category": "Identity Proof",
+      "standardValidityDays": 9999,
+      "requiresAnnualRenewal": false,
+      "description": "12-digit Unique Identification Number issued by UIDAI for student identity and DBT seeding.",
+      "stateAliases": {
+        "Default": "Aadhaar Card / Masked e-Aadhaar"
+      },
+      "tips": "Ensure the student name, father's name, and date of birth match exactly with Class 10th marksheet."
+    },
+    {
+      "id": "fee_receipt",
+      "canonicalName": "College Fee Receipt (Current Academic Year)",
+      "category": "Financial Proof",
+      "standardValidityDays": 365,
+      "requiresAnnualRenewal": true,
+      "description": "Official receipt stamped by college accounts department showing breakdown of tuition, development, and examination fees paid.",
+      "stateAliases": {
+        "Default": "College Accounts Stamped Fee Paid Receipt / Challan"
+      },
+      "tips": "Crucial for calculating unmet tuition deficit in private scholarship applications."
+    },
+    {
+      "id": "disability_cert",
+      "canonicalName": "Unique Disability ID (UDID) / PwD Certificate",
+      "category": "Special Category",
+      "standardValidityDays": 1825,
+      "requiresAnnualRenewal": false,
+      "description": "Disability certificate issued by District Medical Board indicating percentage of disability (minimum 40% required for reservation).",
+      "stateAliases": {
+        "Default": "Government Medical Board Disability Certificate / UDID Card"
+      },
+      "tips": "Must carry clear percentage assessment and physician board seal."
+    },
+    {
+      "id": "single_girl_child_affidavit",
+      "canonicalName": "Single Girl Child Notarized Affidavit",
+      "category": "Special Category",
+      "standardValidityDays": 365,
+      "requiresAnnualRenewal": false,
+      "description": "Affidavit on ₹50 / ₹100 stamp paper attested by First Class Judicial Magistrate or Notary public affirming student is the only child of parents.",
+      "stateAliases": {
+        "Default": "Notarized Affidavit on Non-Judicial Stamp Paper"
+      },
+      "tips": "Must specify parents' names and declare no other living child exists."
+    }
+  ]
+}

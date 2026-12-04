@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GrantGlide: ScholarQuest – Intelligent Indian Scholarship Matching & Document Readiness Engine</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Top Navigation & Brand Header -->
+  <header class="app-header">
+    <div class="header-inner">
+      <div class="brand-section">
+        <div class="brand-logo-icon">🎓</div>
+        <div>
+          <h1 class="brand-title">GrantGlide: ScholarQuest <span class="brand-badge">Mini-Project</span></h1>
+          <p class="brand-subtitle" data-i18n="brandSubtitle">
+            Intelligent Multi-Criteria Scholarship Matching & Document Readiness Engine
+          </p>
+        </div>
+      </div>
+      <div class="header-controls">
+        <div class="language-selector">
+          <span>🌐</span>
+          <select id="langSelect" aria-label="Choose Language">
+            <option value="en">English (India)</option>
+            <option value="hi">हिन्दी (Hindi)</option>
+            <option value="te">తెలుగు (Telugu)</option>
+          </select>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="app-container">
+
+    <!-- Quick Demo Preset Bar for Professor Evaluation -->
+    <div class="demo-preset-bar">
+      <div class="demo-preset-text">
+        🎯 <strong>Evaluation Demo Preset:</strong> Click to instantly load the test case profile:
+        <em>Female • Telangana Domicile • BC Category • ₹1.5L Income • GPA 8.5 (B.Tech)</em>
+      </div>
+      <button class="btn-demo-preset" id="demoPresetBtn" data-i18n="demoPresetBtn">
+        ✨ Load Professor Demo Preset
+      </button>
+    </div>
+
+    <!-- Navigation Tabs -->
+    <nav class="nav-tabs-wrapper" aria-label="Main Navigation Tabs">
+      <button class="nav-tab-btn active" data-tab="feed">
+        <span>🔍</span> <span data-i18n="tabMatching">Scholarship Feed</span>
+      </button>
+      <button class="nav-tab-btn" data-tab="applications">
+        <span>📁</span> <span data-i18n="tabApplications">My Applications & Conflict Tracker</span>
+      </button>
+      <button class="nav-tab-btn" data-tab="locker">
+        <span>📑</span> <span data-i18n="tabLocker">Document Locker & Validity</span>
+      </button>
+      <button class="nav-tab-btn" data-tab="calculator">
+        <span>💰</span> <span data-i18n="tabCalculator">Financial Aid Calculator</span>
+      </button>
+      <button class="nav-tab-btn" data-tab="simulator">
+        <span>📱</span> <span data-i18n="tabWhatsApp">WhatsApp Alert Bot</span>
+      </button>
+    </nav>
+
+    <!-- Expiration Warning Alert Banner (Rendered dynamically if certificates are expiring <30 days) -->
+    <div id="expirationAlertContainer"></div>
+
+    <!-- ========================================== -->
+    <!-- TAB 1: SCHOLARSHIP FEED & INTAKE FORM      -->
+    <!-- ========================================== -->
+    <section class="tab-view-section active" id="tabView_feed">
+      
+      <!-- Student Eligibility Intake Card -->
+      <section class="intake-card">
+        <div class="intake-header">
+          <h2 data-i18n="profileTitle">Student Demographic & Academic Profile Intake</h2>
+          <p data-i18n="profileSubtitle">
+            Evaluates your parameters against multi-dimensional Boolean eligibility trees (income caps, state domicile, reservations, GPA thresholds).
+          </p>
+        </div>
+
+        <form id="intakeForm">
+          <div class="intake-grid">
+            <div class="form-group">
+              <label for="studentName">Student Full Name</label>
+              <input type="text" id="studentName" value="Ananya Sharma" placeholder="e.g. Ananya Sharma" required>
+            </div>
+
+            <div class="form-group">
+              <label for="gender" data-i18n="lblGender">Gender</label>
+              <select id="gender">
+                <option value="Female" selected>Female</option>
+                <option value="Male">Male</option>
+                <option value="Other">Non-Binary / Other</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="state" data-i18n="lblState">State of Domicile</label>
+              <select id="state">
+                <option value="Telangana" selected>Telangana</option>
+                <option value="Andhra Pradesh">Andhra Pradesh</option>
+                <option value="Karnataka">Karnataka</option>
+                <option value="Maharashtra">Maharashtra</option>
+                <option value="Uttar Pradesh">Uttar Pradesh</option>
+                <option value="Tamil Nadu">Tamil Nadu</option>
+                <option value="Delhi">Delhi</option>
+                <option value="Bihar">Bihar</option>
+                <option value="West Bengal">West Bengal</option>
+                <option value="Kerala">Kerala</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="caste" data-i18n="lblCaste">Social Reservation Category (Caste)</label>
+              <select id="caste">
+                <option value="OBC" selected>OBC / BC (Backward Class - Non Creamy Layer)</option>
+                <option value="SC">SC (Scheduled Caste)</option>
+                <option value="ST">ST (Scheduled Tribe)</option>
+                <option value="EWS">EWS (Economically Weaker Section)</option>
+                <option value="General">General / Open Merit</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="annualIncome" data-i18n="lblIncome">Annual Household Family Income (₹)</label>
+              <div class="income-slider-row">
+                <input type="range" id="annualIncome" min="30000" max="1200000" step="10000" value="150000">
+                <span class="income-display-badge" id="incomeDisplay">₹1,50,000 (1.50 Lakhs/yr)</span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="degree" data-i18n="lblDegree">Current Enrolled Degree / Course</label>
+              <select id="degree">
+                <option value="B.Tech" selected>B.Tech / B.E. (Engineering)</option>
+                <option value="MBBS">MBBS / Healthcare</option>
+                <option value="B.Sc">B.Sc (Sciences)</option>
+                <option value="B.Com">B.Com / B.A.</option>
+                <option value="Diploma">Polytechnic / Diploma</option>
+                <option value="M.Tech">M.Tech / MBA (Post-Graduate)</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="gpa" data-i18n="lblGpa">Current Academic Merit (GPA on 10-point scale / %)</label>
+              <input type="number" id="gpa" min="4.0" max="10.0" step="0.1" value="8.5" placeholder="e.g. 8.5">
+            </div>
+
+            <div class="intake-actions">
+              <button type="submit" class="btn btn-primary" data-i18n="btnEvaluate">
+                ⚡ Evaluate Eligibility & Match Grants
+              </button>
+            </div>
+          </div>
+        </form>
+      </section>
+
+      <!-- Match Summary Banner -->
+      <div id="matchSummaryBanner"></div>
+
+      <!-- Filter Pills Bar & Toolbar Section -->
+      <div class="toolbar-section">
+        <div class="filter-pills-row" role="group" aria-label="Filter grants by category">
+          <button class="filter-pill active" data-category="ALL">All Eligible Schemes</button>
+          <button class="filter-pill" data-category="Women in STEM">👩‍💻 Women in STEM</button>
+          <button class="filter-pill" data-category="Government">🏛️ Government Grants</button>
+          <button class="filter-pill" data-category="Need-Based">🤝 Need-Based CSR</button>
+          <button class="filter-pill" data-category="Merit-Based">🏅 Merit-Based</button>
+        </div>
+
+        <div class="search-sort-row">
+          <div class="search-input-box">
+            <span class="search-icon">🔍</span>
+            <input type="text" id="searchScholarship" placeholder="Search by scheme title, ministry, or CSR foundation...">
+          </div>
+          <select id="sortSelect" class="sort-select" aria-label="Sort scholarships">
+            <option value="matchScore">Sort: Match Score (Highest)</option>
+            <option value="deadline">Sort: Deadline (Nearest First)</option>
+            <option value="award">Sort: Grant Amount (Highest First)</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Live Scholarships Feed Grid -->
+      <div class="scholarships-grid" id="scholarshipsGrid">
+        <!-- Rendered dynamically by app.js -->
+      </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- TAB 2: MY APPLICATIONS & CONFLICT TRACKER  -->
+    <!-- ========================================== -->
+    <section class="tab-view-section" id="tabView_applications">
+      <div class="intake-header">
+        <h2>Saved & Applied Scholarship Pipeline</h2>
+        <p>
+          Organize applications across stages (Bookmarked, Applied, Under Review, Awarded) with automated Dual-Availing Policy Conflict warnings.
+        </p>
+      </div>
+
+      <!-- Policy Conflict Alert Banner -->
+      <div id="policyConflictBanner" style="display: none;"></div>
+
+      <!-- Kanban Pipeline Board -->
+      <div id="applicationsContainer"></div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- TAB 3: DOCUMENT LOCKER & VALIDITY MONITOR  -->
+    <!-- ========================================== -->
+    <section class="tab-view-section" id="tabView_locker">
+      <div class="intake-header">
+        <h2>Student Digital Document Locker & Revenue Expiration Monitor</h2>
+        <p>
+          Stores your digital certificates, maps state-specific nomenclature aliases (MeeSeva, e-District, Nadakacheri), and flags certificates requiring annual re-certification.
+        </p>
+      </div>
+      <div class="document-locker-grid" id="documentLockerGrid"></div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- TAB 4: FINANCIAL AID DEFICIT CALCULATOR    -->
+    <!-- ========================================== -->
+    <section class="tab-view-section" id="tabView_calculator">
+      <div class="calc-card">
+        <div class="intake-header">
+          <h2>College Financial Aid Deficit Calculator</h2>
+          <p>
+            Estimates total college tuition deficit and recommends optimal combinations of legally non-conflicting scholarships.
+          </p>
+        </div>
+
+        <form id="calculatorForm">
+          <div class="calc-grid">
+            <div class="form-group">
+              <label for="calcTuition">Annual College Tuition Fee (₹)</label>
+              <input type="number" id="calcTuition" value="85000" step="5000">
+            </div>
+            <div class="form-group">
+              <label for="calcHostel">Annual Hostel / Boarding Fee (₹)</label>
+              <input type="number" id="calcHostel" value="45000" step="5000">
+            </div>
+            <div class="form-group">
+              <label for="calcSupplies">Books, Laptop & Study Expenses (₹)</label>
+              <input type="number" id="calcSupplies" value="20000" step="5000">
+            </div>
+            <div class="form-group">
+              <label for="calcContribution">Family Annual Contribution Capacity (₹)</label>
+              <input type="number" id="calcContribution" value="25000" step="5000">
+            </div>
+          </div>
+          <div style="margin-top: 1rem; display: flex; justify-content: flex-end;">
+            <button type="submit" class="btn btn-primary">
+              Calculate Deficit & Recommend Optimal Stack
+            </button>
+          </div>
+        </form>
+
+        <div id="calcResultsContainer"></div>
+      </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- TAB 5: WHATSAPP DEADLINE ALERT SIMULATOR   -->
+    <!-- ========================================== -->
+    <section class="tab-view-section" id="tabView_simulator">
+      <div class="calc-card">
+        <div class="intake-header">
+          <h2>WhatsApp Deadline Alert Bot Simulator</h2>
+          <p>
+            Ensures students from rural and marginalized areas without regular high-speed desktop internet receive timely deadline reminders and document renewal alerts on WhatsApp.
+          </p>
+        </div>
+
+        <div class="whatsapp-simulator-layout">
+          <div class="wa-controls-card">
+            <div class="form-group" style="margin-bottom: 1rem;">
+              <label for="waPhone">Student Mobile Number</label>
+              <input type="text" id="waPhone" value="+91 98765 43210" placeholder="+91 98765 43210">
+            </div>
+
+            <div class="form-group" style="margin-bottom: 1rem;">
+              <label for="waCadence">Alert Schedule Frequency</label>
+              <select id="waCadence">
+                <option value="weekly">Every Monday Morning (Weekly Digest)</option>
+                <option value="three_days" selected>3 Days Prior to Grant Deadline (Urgent Alert)</option>
+                <option value="emergency">24 Hours Remaining (Emergency Flash)</option>
+              </select>
+            </div>
+
+            <div class="form-group" style="margin-bottom: 1.25rem;">
+              <label>Alert Channels</label>
+              <div style="font-size: 0.85rem; color: var(--text-secondary); display: flex; flex-direction: column; gap: 0.35rem;">
+                <label><input type="checkbox" checked disabled> WhatsApp Cloud API Verified Template</label>
+                <label><input type="checkbox" checked disabled> SMS Fallback via National Informatics Centre (NIC)</label>
+              </div>
+            </div>
+
+            <button type="button" class="btn btn-primary" id="btnSimulateWhatsApp" style="width: 100%;">
+              📱 Send Simulated Test WhatsApp Alert
+            </button>
+          </div>
+
+          <div id="waPhonePreviewContainer"></div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========================================== -->
+  <!-- MODAL 1: SCHEME INSPECTOR MODAL            -->
+  <!-- ========================================== -->
+  <div class="modal-overlay" id="schemeInspectorModal">
+    <div class="modal-backdrop"></div>
+    <div class="modal-container">
+      <div class="modal-header">
+        <span class="modal-title">Scheme Inspector</span>
+        <button class="modal-close" aria-label="Close dialog">&times;</button>
+      </div>
+      <div class="modal-body" id="inspectorModalBody">
+        <!-- Rendered dynamically -->
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================== -->
+  <!-- MODAL 2: DOCUMENT CHECKLIST MODAL          -->
+  <!-- ========================================== -->
+  <div class="modal-overlay" id="documentChecklistModal">
+    <div class="modal-backdrop"></div>
+    <div class="modal-container">
+      <div class="modal-header">
+        <span class="modal-title">Interactive Document Readiness Checklist</span>
+        <button class="modal-close" aria-label="Close dialog">&times;</button>
+      </div>
+      <div class="modal-body" id="checklistModalBody">
+        <!-- Rendered dynamically -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Modular Application Scripts -->
+  <script src="js/i18n.js"></script>
+  <script src="js/matcher.js"></script>
+  <script src="js/countdown.js"></script>
+  <script src="js/documents.js"></script>
+  <script src="js/tracker.js"></script>
+  <script src="js/calculator.js"></script>
+  <script src="js/simulator.js"></script>
+  <script src="js/app.js"></script>
+
+</body>
+</html>
